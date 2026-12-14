@@ -1,0 +1,7 @@
+{
+  "name": "yuqiao-miniprogram",
+  "private": true,
+  "scripts": {
+    "validate": "node tools/validate-project.js"
+  }
+}

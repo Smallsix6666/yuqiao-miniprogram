@@ -1,0 +1,89 @@
+<view class="home safe-page">
+  <view class="hero-glow hero-glow-one"></view>
+  <view class="hero-glow hero-glow-two"></view>
+
+  <view class="top">
+    <view class="identity">
+      <image wx:if="{{avatarUrl}}" class="avatar" src="{{avatarUrl}}" mode="aspectFill" />
+      <view wx:else class="avatar avatar-placeholder"><view class="avatar-head"></view><view class="avatar-body"></view></view>
+      <view class="identity-copy">
+        <view class="greeting">{{greeting}}，{{userName}}</view>
+        <view class="subgreeting">今天也一起稳稳地进步</view>
+      </view>
+    </view>
+    <view class="streak"><text class="flame">●</text><text>连续 {{consecutiveDays}} 天</text></view>
+  </view>
+
+  <view class="content">
+    <view class="progress-card card">
+      <view class="progress-copy">
+        <view class="eyebrow">总体训练进度</view>
+        <view class="progress-title"><text>{{progress}}%</text> 已完成</view>
+        <view class="progress-desc" wx:if="{{total}}">已完成 {{completed}} / {{total}} 项训练，坚持积累会让表达更自然。</view>
+        <view class="progress-desc" wx:else>题库准备中，暂时没有可统计的训练内容。</view>
+      </view>
+      <view class="ring" style="background: conic-gradient(#ffffff {{progress}}%, rgba(255,255,255,.2) 0);"><view><text>{{progress}}</text><text class="ring-unit">%</text></view></view>
+      <view class="linear-track"><view style="width: {{progress}}%"></view></view>
+    </view>
+
+    <view class="checkin-card card {{hasCheckedIn ? 'checked' : ''}}">
+      <view class="checkin-head">
+        <view class="checkin-identity">
+          <view class="calendar-mark"><text class="calendar-top"></text><text>{{hasCheckedIn ? '✓' : '今'}}</text></view>
+          <view class="checkin-copy">
+            <text class="checkin-title">{{hasCheckedIn ? '今日打卡已完成' : '每日康复打卡'}}</text>
+            <text class="checkin-desc">{{hasCheckedIn ? '每一次坚持，都在积累看得见的进步' : '用一个小动作，开启今天的训练'}}</text>
+          </view>
+        </view>
+        <view class="status-pill {{hasCheckedIn ? 'done' : ''}}">{{hasCheckedIn ? '已完成' : '待打卡'}}</view>
+      </view>
+
+      <view class="checkin-stats">
+        <view class="checkin-stat"><text class="stat-number">{{consecutiveDays}}</text><text class="stat-unit">天</text><text class="stat-label">连续打卡</text></view>
+        <view class="stat-line"></view>
+        <view class="checkin-stat"><text class="stat-number">{{totalCheckInDays}}</text><text class="stat-unit">天</text><text class="stat-label">累计打卡</text></view>
+      </view>
+
+      <view class="week-strip">
+        <view class="week-item" wx:for="{{weekDays}}" wx:key="key">
+          <text class="week-label">{{item.label}}</text>
+          <view class="day-dot {{item.checked ? 'active' : ''}} {{item.today ? 'today' : ''}}">{{item.checked ? '✓' : item.day}}</view>
+        </view>
+      </view>
+
+      <view wx:if="{{checkInError}}" class="checkin-error">{{checkInError}}</view>
+      <button class="checkin-button {{hasCheckedIn ? 'done' : ''}}" loading="{{checkingIn}}" disabled="{{checkingIn || hasCheckedIn}}" bindtap="handleCheckIn">
+        {{checkingIn ? '正在记录...' : (hasCheckedIn ? '今天已完成' : '完成今日打卡')}}
+      </button>
+    </view>
+
+    <view class="section-heading"><text>开始训练</text><text class="more" data-url="/pages/trainingLevel/trainingLevel" bindtap="openPage">全部训练 ›</text></view>
+    <view class="training-grid">
+      <view class="training-card vocab" data-url="/pages/combinedPractice/combinedPractice" bindtap="openPage"><view class="training-icon"><view class="icon-glyph icon-mic"><view class="icon-detail"></view></view></view><text class="training-title">词汇发音</text><text class="training-desc">标准发音 · 智能匹配</text><view class="go">开始训练 <text>›</text></view></view>
+      <view class="training-card sentence" data-url="/pages/sentencePractice/sentencePractice" bindtap="openPage"><view class="training-icon"><view class="icon-glyph icon-chat"><view class="icon-detail"></view></view></view><text class="training-title">语句表达</text><text class="training-desc">连贯表达 · 节奏训练</text><view class="go">开始训练 <text>›</text></view></view>
+    </view>
+
+    <view class="section-heading"><text>辅助学习</text></view>
+    <view class="service-list card">
+      <view class="service-row" data-url="/pages/videoLearn/videoLearn" bindtap="openPage"><view class="service-icon video"><view class="icon-glyph icon-play"></view></view><view class="service-copy"><text>发音视频课</text><text class="sub">跟随示范练习口型与舌位</text></view><text class="arrow">›</text></view>
+      <view class="service-row" data-url="/pages/dialect/dialect" bindtap="openPage"><view class="service-icon dialect"><view class="icon-glyph icon-wave"><view class="icon-detail"></view></view></view><view class="service-copy"><text>方言情景对话</text><text class="sub">熟悉不同表达，增强适应能力</text></view><text class="arrow">›</text></view>
+      <view class="service-row" data-url="/pages/wristbandSetting/wristbandSetting" bindtap="openPage"><view class="service-icon wrist"><view class="icon-glyph icon-wrist"></view></view><view class="service-copy"><text>连接康复手环</text><text class="sub">辅助观察心率与训练状态</text></view><text class="arrow">›</text></view>
+    </view>
+
+    <view class="safety-note">训练建议仅作康复辅助，不能替代专业医疗诊断。</view>
+  </view>
+
+  <view wx:if="{{showCelebration}}" class="celebration-mask" catchtouchmove="stopPropagation">
+    <view class="confetti-stage">
+      <view wx:for="{{confettiPieces}}" wx:key="index" class="confetti confetti-{{index}}"></view>
+    </view>
+    <view class="celebration-card" catchtap="stopPropagation">
+      <view class="success-rings"><view class="success-icon">✓</view></view>
+      <view class="celebration-kicker">CHECK-IN COMPLETE</view>
+      <view class="celebration-title">今日打卡成功</view>
+      <view class="celebration-copy">已连续坚持 <text>{{celebrationDays}}</text> 天，今天的努力已经记录。</view>
+      <button class="celebration-primary" bindtap="continueTraining">继续今天的训练</button>
+      <button class="celebration-secondary" bindtap="closeCelebration">稍后再练</button>
+    </view>
+  </view>
+</view>

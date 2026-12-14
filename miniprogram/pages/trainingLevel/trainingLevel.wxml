@@ -1,0 +1,9 @@
+<view class="page safe-page">
+  <view class="hero"><view class="eyebrow">分阶段康复训练</view><view class="title">选择适合你的训练阶段</view><view class="subtitle">建议从初期适应开始，根据完成情况逐步提升难度</view></view>
+  <view class="levels">
+    <view class="level-card beginner card" bindtap="goToTrainingWithLevel" data-level="初级训练"><view class="badge">01</view><view class="copy"><text class="name">初期适应</text><text class="desc">单字和高频词，建立开口信心</text><text class="meta">建议每天 10–15 分钟</text></view><text class="arrow">›</text></view>
+    <view class="level-card intermediate card" bindtap="goToTrainingWithLevel" data-level="中级训练"><view class="badge">02</view><view class="copy"><text class="name">强化训练</text><text class="desc">短句表达与节奏控制</text><text class="meta">建议每天 15–20 分钟</text></view><text class="arrow">›</text></view>
+    <view class="level-card advanced card" bindtap="goToTrainingWithLevel" data-level="高级训练"><view class="badge">03</view><view class="copy"><text class="name">巩固提升</text><text class="desc">复杂语句与生活场景表达</text><text class="meta">建议在指导下循序完成</text></view><text class="arrow">›</text></view>
+  </view>
+  <view class="tip"><text class="tip-title">训练提示</text><text>如感到疲劳或不适，请暂停训练。准确完成比追求速度更重要。</text></view>
+</view>

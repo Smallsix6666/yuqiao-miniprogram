@@ -1,0 +1,7 @@
+[
+  { "_id": "seed_sentence_001", "topic": "表达问候", "sentence": "你好，很高兴见到你。", "level": "简单" },
+  { "_id": "seed_sentence_002", "topic": "表达需求", "sentence": "请给我一杯温水。", "level": "简单" },
+  { "_id": "seed_sentence_003", "topic": "说明状态", "sentence": "我有一点累，想休息一会儿。", "level": "较简单" },
+  { "_id": "seed_sentence_004", "topic": "描述计划", "sentence": "今天天气很好，我准备去公园散步。", "level": "中等" },
+  { "_id": "seed_sentence_005", "topic": "完整叙述", "sentence": "吃过早餐以后，我先做康复训练，然后再阅读半小时。", "level": "较难" }
+]

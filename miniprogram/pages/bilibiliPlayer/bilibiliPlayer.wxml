@@ -1,0 +1,17 @@
+<view class="container">
+  <!-- 播放页导航栏 -->
+  <view class="nav-bar">
+    <view class="back-btn" bindtap="navigateBack">
+      <text class="iconfont">‹</text>
+      <text>返回</text>
+    </view>
+    <text class="title">{{videoTitle}}</text>
+  </view>
+  
+  <!-- 视频播放区域 -->
+  <web-view 
+    src="{{videoUrl}}" 
+    class="video-container"
+    bindmessage="onMessage"
+  ></web-view>
+</view>

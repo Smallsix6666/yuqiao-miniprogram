@@ -1,0 +1,118 @@
+<view class="admin-background">
+    <!-- 导航栏 -->
+    <view class="nav-bar">
+        <view class="nav-item {{activeTab === 'questions' ? 'active' : ''}}" 
+              bindtap="switchTab" data-tab="questions">题目管理</view>
+        <view class="nav-item {{activeTab === 'progress' ? 'active' : ''}}" 
+              bindtap="switchTab" data-tab="progress">用户进度</view>
+    </view>
+
+    <!-- 题目管理面板 -->
+    <view class="panel" hidden="{{activeTab !== 'questions'}}">
+        <view class="panel-header">
+            <text class="title">题目管理</text>
+            <view class="type-switch">
+                <view class="type-item {{questionType === 'vocabulary' ? 'active' : ''}}" 
+                      bindtap="switchQuestionType" data-type="vocabulary">词汇题</view>
+                <view class="type-item {{questionType === 'sentence' ? 'active' : ''}}" 
+                      bindtap="switchQuestionType" data-type="sentence">句子题</view>
+            </view>
+        </view>
+
+        <!-- 搜索和筛选 -->
+        <view class="search-filter-container">
+            <view class="search-box">
+                <input class="search-input" 
+                       placeholder="搜索题目" 
+                       bindinput="onSearchInput" 
+                       value="{{searchQuery}}"/>
+            </view>
+            <view class="level-selector">
+                <picker bindchange="onInput" 
+                        value="{{levelIndex}}" 
+                        range="{{levelOptions}}" 
+                        data-field="level">
+                    <view class="picker-text">{{newQuestion.level}}</view>
+                </picker>
+            </view>
+        </view>
+
+        <!-- 添加题目按钮 -->
+        <view class="add-btn-container">
+            <button class="btn-add" bindtap="addQuestion" data-type="vocabulary" wx:if="{{questionType === 'vocabulary'}}">添加词汇题</button>
+            <button class="btn-add" bindtap="addQuestion" data-type="sentence" wx:else>添加句子题</button>
+        </view>
+
+        <!-- 题目列表 -->
+        <view class="question-list" wx:if="{{!loading}}">
+            <view class="question-item" wx:for="{{questions}}" wx:key="_id">
+                <view class="question-content">
+                    <block wx:if="{{questionType === 'vocabulary'}}">
+                        <text class="word-text">{{item.word}}</text>
+                        <text class="level-tag">{{item.level}}</text>
+                    </block>
+                    <block wx:else>
+                        <text class="topic-text">题目：{{item.topic}}</text>
+                        <view class="sentence-text">句子：{{item.sentence}}</view>
+                        <text class="level-tag">{{item.level}}</text>
+                    </block>
+                </view>
+                <view class="question-actions">
+                    <button class="btn-edit" 
+                            bindtap="editQuestion" 
+                            data-question="{{item}}"
+                            data-id="{{item._id}}">编辑</button>
+                    <button class="btn-delete" 
+                            bindtap="deleteQuestion" 
+                            data-id="{{item._id}}">删除</button>
+                </view>
+            </view>
+            <view class="empty-tip" wx:if="{{questions.length === 0}}">暂无题目数据</view>
+        </view>
+    </view>
+
+    <!-- 用户进度面板 -->
+    <view class="panel" hidden="{{activeTab !== 'progress'}}">
+        <view class="panel-header">
+            <text class="title">用户练习进度</text>
+            <!-- <button class="btn-export" bindtap="exportStats">导出数据</button> -->
+        </view>
+        <view class="stats-overview">
+            <view class="stat-item">
+                <text class="stat-label">总用户数</text>
+                <text class="stat-value">{{totalUsers}}</text>
+            </view>
+            <view class="stat-item">
+                <text class="stat-label">总题目数</text>
+                <text class="stat-value">{{totalQuestions}}</text>
+            </view>
+            <view class="stat-item">
+                <text class="stat-label">平均完成率</text>
+                <text class="stat-value">{{averageCompletion}}%</text>
+            </view>
+        </view>
+        <view class="progress-list" wx:if="{{!loading}}">
+            <view class="progress-item" wx:for="{{userProgressList}}" wx:key="_openid">
+                <view class="user-info">
+                    <text class="user-id">用户ID: {{item._openid}}</text>
+                    <text class="completion-rate">完成率：{{item.completionRate}}</text>
+                </view>
+                <view class="progress-details">
+                    <text>完成题目：{{item.completedCount}}</text>
+                    <text>句子练习：{{item.sentenceCount || 0}}</text>
+                    <text>普通练习：{{item.normalCount || 0}}</text>
+                    <text>最后练习：{{item.lastPracticeTime}}</text>
+                </view>
+            </view>
+            <view class="empty-tip" wx:if="{{userProgressList.length === 0}}">暂无用户数据</view>
+        </view>
+    </view>
+
+    <!-- 加载提示 -->
+    <view class="loading" wx:if="{{loading}}">
+        <text>加载中...</text>
+    </view>
+
+    <!-- 退出登录按钮 -->
+    <button class="btn-logout" bindtap="logout">退出登录</button>
+</view>

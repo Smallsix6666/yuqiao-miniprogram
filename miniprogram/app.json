@@ -1,0 +1,75 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/index/index",
+    "pages/register/register",
+    "pages/training/training",
+    "pages/report/report",
+    "pages/ai/ai",
+    "pages/chat/chat",
+    "pages/bilibiliPlayer/bilibiliPlayer",
+    "pages/videoLearn/videoLearn",
+    "pages/trainingLevel/trainingLevel",
+    "pages/test/test",
+    "pages/stageTest/stageTest",
+    "pages/imageTest/imageTest",
+    "pages/dialect/dialect",
+    "pages/combinedPractice/combinedPractice",
+    "pages/sentencePractice/sentencePractice",
+    "pages/adminLogin/adminLogin",
+    "pages/adminConsole/adminConsole",
+    "pages/adminVocabularyEdit/adminVocabularyEdit",
+    "pages/adminSentenceEdit/adminSentenceEdit",
+    "pages/wristbandSetting/wristbandSetting",
+    "pages/userInfo/userInfo",
+    "pages/settings/settings",
+    "pages/agreement/agreement"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#3568F0",
+    "navigationBarTitleText": "语桥计划",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F5F7FB"
+  },
+  "permission": {
+    "scope.record": {
+      "desc": "用于录制朗读内容并进行发音识别与康复训练评分"
+    },
+    "scope.camera": {
+      "desc": "用于用户主动开启的口型和表情辅助训练"
+    }
+  },
+  "tabBar": {
+    "color": "#666666",         
+    "selectedColor": "#3568F0", 
+    "backgroundColor": "#ffffff", 
+    "borderStyle": "black",    
+    "list": [
+      {
+        "pagePath": "pages/index/index", 
+        "text": "训练",
+        "iconPath": "images/practice.jpg",  
+        "selectedIconPath": "images/practice.jpg" 
+      },
+      {
+        "pagePath": "pages/test/test",
+        "text": "测试",
+        "iconPath": "images/test1.jpg",
+        "selectedIconPath": "images/test1.jpg"
+      },
+      {
+        "pagePath": "pages/ai/ai", 
+        "text": "AI学",
+        "iconPath": "images/ai.jpg",
+        "selectedIconPath": "images/ai.jpg"
+      },
+      {
+        "pagePath": "pages/report/report", 
+        "text": "我的",
+        "iconPath": "images/my.jpg",
+        "selectedIconPath": "images/my.jpg"
+      }
+    ]
+  }
+}

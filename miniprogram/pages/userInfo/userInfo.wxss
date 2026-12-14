@@ -1,0 +1,15 @@
+.page { padding: 28rpx; background: #f5f7fb; }
+.avatar-section { padding: 38rpx; margin-bottom: 24rpx; }
+.avatar-button { background: transparent; padding: 0; display: flex; flex-direction: column; align-items: center; color: #3568f0; font-size: 24rpx; }
+.avatar-button image { width: 154rpx; height: 154rpx; border-radius: 44rpx; margin-bottom: 16rpx; border: 5rpx solid #edf2ff; }
+.profile-avatar-empty { position: relative; width: 154rpx; height: 154rpx; margin-bottom: 16rpx; overflow: hidden; border: 5rpx solid #edf2ff; border-radius: 44rpx; background: linear-gradient(145deg, #eef2f8, #dfe6f1); box-sizing: border-box; }
+.profile-avatar-head { position: absolute; width: 46rpx; height: 46rpx; left: 49rpx; top: 31rpx; border-radius: 50%; background: #9ca9bd; }
+.profile-avatar-body { position: absolute; width: 92rpx; height: 58rpx; left: 26rpx; bottom: 15rpx; border-radius: 52rpx 52rpx 20rpx 20rpx; background: #9ca9bd; }
+.form { padding: 0 28rpx; }
+.field { min-height: 112rpx; display: flex; align-items: center; border-bottom: 1rpx solid #edf0f5; }
+.field:last-child { border-bottom: 0; }
+.label { width: 150rpx; color: #263550; font-size: 27rpx; }
+.field input, .field textarea { flex: 1; font-size: 27rpx; color: #17223b; text-align: right; }
+.goal { align-items: flex-start; padding: 30rpx 0; }
+.goal textarea { height: 150rpx; text-align: left; background: #f7f9fc; border-radius: 18rpx; padding: 18rpx; box-sizing: border-box; }
+.save { margin-top: 34rpx; }

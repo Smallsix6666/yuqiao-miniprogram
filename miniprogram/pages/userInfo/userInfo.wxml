@@ -1,0 +1,15 @@
+<view class="page safe-page">
+  <view class="avatar-section card">
+    <button class="avatar-button" open-type="chooseAvatar" bindchooseavatar="onChooseAvatar">
+      <image wx:if="{{avatarUrl}}" src="{{avatarUrl}}" mode="aspectFill" />
+      <view wx:else class="profile-avatar-empty"><view class="profile-avatar-head"></view><view class="profile-avatar-body"></view></view>
+      <text>{{avatarUrl ? '更换头像' : '选择头像'}}</text>
+    </button>
+  </view>
+  <view class="form card">
+    <view class="field"><text class="label">昵称</text><input type="nickname" maxlength="20" value="{{nickName}}" bindinput="onNickNameInput" placeholder="请输入昵称" /></view>
+    <view class="field"><text class="label">个性签名</text><input maxlength="40" value="{{slogan}}" bindinput="onSloganInput" placeholder="写一句鼓励自己的话" /></view>
+    <view class="field goal"><text class="label">康复目标</text><textarea maxlength="100" value="{{rehabilitationGoal}}" bindinput="onGoalInput" placeholder="例如：能够清晰表达日常需求" /></view>
+  </view>
+  <button class="primary-button save" loading="{{saving}}" disabled="{{saving}}" bindtap="save">保存资料</button>
+</view>

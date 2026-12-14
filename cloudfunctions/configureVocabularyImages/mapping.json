@@ -1,0 +1,502 @@
+[
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa239e0424c",
+    "word": "衣服",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yifu.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ea9d1eac1b19",
+    "word": "奶奶",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/nainai.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ea9f01720845",
+    "word": "香蕉",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiangjiao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ea9e6f8afcc1",
+    "word": "苹果",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/pingguo.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa57a54f896",
+    "word": "桌子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/zhuozi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa92c313c1f",
+    "word": "月亮",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yueliang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eabb0bc54e09",
+    "word": "裙子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/qunzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa36d5c5244",
+    "word": "鞋子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiezi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ea9c68bb694c",
+    "word": "爷爷",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yeye.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaad1f329740",
+    "word": "雨伞",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yusan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ea9a3b4f7386",
+    "word": "爸爸",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/baba.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaca47ff0962",
+    "word": "邮局",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/youju.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead22e041611",
+    "word": "扫描仪",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/saomiaoyi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead569c9937e",
+    "word": "充电器",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chongdianqi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa13705dcb6",
+    "word": "米饭",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/mifan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ea9b1782d812",
+    "word": "妈妈",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/mama.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eabd544898c1",
+    "word": "书架",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shujia.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab140824230",
+    "word": "卫生间",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/weishengjian.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac6309c3fbf",
+    "word": "银行",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yinhang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa632508db0",
+    "word": "椅子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yizi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaac66af54b4",
+    "word": "飞机",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/feiji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab867e5c89d",
+    "word": "手套",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shoutao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac37153ff08",
+    "word": "学校",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xuexiao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab05d565a11",
+    "word": "客厅",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/keting.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab644943eeb",
+    "word": "书包",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shubao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaae5decd92a",
+    "word": "厨房",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chufang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eabe775af673",
+    "word": "窗户",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chuanghu.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa04633d5a7",
+    "word": "水杯",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shuibei.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab23c27b45c",
+    "word": "冰箱",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/bingxiang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab3360b06ea",
+    "word": "空调",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kongtiao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab753d67ee0",
+    "word": "眼镜",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yanjing.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac462516206",
+    "word": "超市",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chaoshi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead86d3c689b",
+    "word": "键盘",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/jianpan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac03b1d019b",
+    "word": "地板",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/diban.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac25e70864f",
+    "word": "医院",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yiyuan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead61c212870",
+    "word": "耳机",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/erji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa40b3e26db",
+    "word": "床",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chuang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac106e63f01",
+    "word": "天花板",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tianhuaban.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaaf57deb300",
+    "word": "卧室",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/woshi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eacc6abf3217",
+    "word": "微波炉",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/weibolu.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac90267f487",
+    "word": "图书馆",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tushuguan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead91300bfb3",
+    "word": "鼠标",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shubiao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab93563bbdf",
+    "word": "帽子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/maozi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac85bd186f1",
+    "word": "电影院",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dianyingyuan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eacd0997d60d",
+    "word": "烤箱",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kaoxiang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eace00e6b387",
+    "word": "洗衣机",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiyiji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead05b94ab9f",
+    "word": "吸尘器",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xichenqi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab47e2e3316",
+    "word": "电脑",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/diannao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eabf5f4d2172",
+    "word": "门",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/men.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eacb5077f70d",
+    "word": "车站",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chezhan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eacf5d9f600c",
+    "word": "烘干机",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/hongganji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead16228e45a",
+    "word": "打印机",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dayinji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead4176d059a",
+    "word": "路由器",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/luyouqi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa77d25dc8a",
+    "word": "电视",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dianshi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaa867df81fc",
+    "word": "太阳",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/taiyang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaba029e3b7d",
+    "word": "裤子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kuzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eabc7b540822",
+    "word": "沙发",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shafa.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead75ce4a0a6",
+    "word": "麦克风",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/maikefeng.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaaa4f9a1a4f",
+    "word": "星星",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xingxing.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaab584b21a0",
+    "word": "汽车",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/qiche.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eab502bbedb4",
+    "word": "手机",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shouji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac510fa8fd3",
+    "word": "公园",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/gongyuan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eac73d156169",
+    "word": "餐厅",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/canting.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2ead377301a18",
+    "word": "投影仪",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/touyingyi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae35dc24e33",
+    "word": "盘子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/panzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eadf2ad4d845",
+    "word": "蜡烛",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/lazhu.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaed506b99db",
+    "word": "牙膏",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yagao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaee16ca7b57",
+    "word": "牙刷",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yashua.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eade46c4da9d",
+    "word": "花瓶",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/huaping.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eafa5b425e49",
+    "word": "锤子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chuizi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eafb71a8e869",
+    "word": "钉子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dingzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaec2817cb05",
+    "word": "沐浴露",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/muyulu.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae02614d8ff",
+    "word": "勺子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shaozi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eada7125cba5",
+    "word": "摄像头",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shexiangtou.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae24351db8d",
+    "word": "筷子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kuaizi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eafd7108d0b7",
+    "word": "扳手",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/banshou.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf169183c36",
+    "word": "梳子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shuzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eadb610e32db",
+    "word": "遥控器",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yaokongqi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae54341abc8",
+    "word": "锅",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/guo.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae43a23538f",
+    "word": "碗",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/wan.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf435a591ec",
+    "word": "拖把",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tuoba.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf8786cb3fd",
+    "word": "垃圾桶",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/lajitong.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eafc6d5e42cc",
+    "word": "螺丝刀",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/luosidao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf77336748c",
+    "word": "垃圾袋",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/lajidai.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae822e228d4",
+    "word": "案板",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/anban.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae9657a4738",
+    "word": "调料",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tiaoliao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf675570531",
+    "word": "簸箕",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/boji.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae670cc9aad",
+    "word": "铲子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chanzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae738ffbfae",
+    "word": "菜刀",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/caidao.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf075ae6c71",
+    "word": "浴巾",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yujin.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eadc53475977",
+    "word": "相册",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiangce.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eadd57369880",
+    "word": "相框",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiangkuang.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf22acd2e71",
+    "word": "镜子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/jingzi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eae128f421b7",
+    "word": "叉子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chazi.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaea2017aa29",
+    "word": "化妆品",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/huazhuangpin.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaeb2fd580e5",
+    "word": "洗发水",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xifashui.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaef5ae955ff",
+    "word": "毛巾",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/maojin.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf31c03899c",
+    "word": "衣架",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yijia.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf563064669",
+    "word": "扫帚",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/saozhou.jpg"
+  },
+  {
+    "_id": "a0bcc5a1690216cf00a2eaf928f3932f",
+    "word": "梯子",
+    "imageFileID": "cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tizi.jpg"
+  }
+]

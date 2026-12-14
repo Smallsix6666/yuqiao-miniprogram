@@ -1,0 +1,9 @@
+{
+  "name": "receiveWristbandData",
+  "version": "1.0.0",
+  "description": "接收和处理手环数据，提供实时反馈",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

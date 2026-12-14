@@ -1,0 +1,84 @@
+<view class="container">
+  <view class="title-container">
+    <view class="title-area">
+      <view class="main-title">语句扩展练习</view>
+      <view class="sub-title">根据缩写提示扩展为完整句子</view>
+    </view>
+  </view>
+
+  <!-- 题目内容 -->
+  <view class="bg-neutral-50 rounded-xl p-5 mb-4">
+    <view class="text-neutral-800 text-lg mb-3">缩写提示：</view>
+    <view class="abbreviation-sentence mb-4">{{practiceItem.abbreviation}}</view>
+
+    <view class="text-neutral-800 text-lg mb-3">完整语句参考（评分基准）：</view>
+    <view class="full-sentence-example">{{practiceItem.fullExample}}</view>
+  </view>
+
+  <!-- 输入区域 -->
+  <view class="input-area mb-4">
+    <textarea
+      class="w-full p-4 border border-neutral-300 rounded-lg input-focus resize-none large-input"
+      placeholder="请根据缩写提示，扩展出完整句子..."
+      value="{{userAnswer}}"
+      bindinput="onInput"
+    ></textarea>
+  </view>
+
+  <!-- 操作按钮区域 -->
+  <view class="function-buttons flex flex-wrap gap-4 justify-center mb-4">
+    <button class="btn-icon" bindtap="toggleRecording">
+      <view class="text-xl">{{isRecording ? '⏹️' : '🎤'}}</view>
+      <view class="recording-indicator hidden {{isRecording ? 'block animate-pulse' : ''}}"></view>
+    </button>
+    <button class="btn-icon" bindtap="playWechatTTS">
+      <view class="text-xl">🔊</view>
+    </button>
+    <button class="btn-primary" bindtap="checkAnswer">提交答案</button>
+  </view>
+
+  <!-- 手环实时状态显示 -->
+  <view class="wristband-status" wx:if="{{wristbandConnected}}">
+    <view class="status-header">
+      <text class="status-title">⌚ 手环实时监测</text>
+      <text class="status-badge">已连接</text>
+    </view>
+    <view class="status-content">
+      <view class="status-item">
+        <text class="status-label">❤️ 心率</text>
+        <text class="status-value">{{heartRate}} bpm</text>
+      </view>
+      <view class="status-item">
+        <text class="status-label">😰 紧张度</text>
+        <text class="status-value">{{stressLevel}}</text>
+      </view>
+    </view>
+    <view class="realtime-feedback" wx:if="{{realtimeFeedback}}">
+      <text class="feedback-text">💡 {{realtimeFeedback}}</text>
+    </view>
+  </view>
+
+  <!-- 答案反馈区域 -->
+  <view class="bg-neutral-50 rounded-xl p-5 mb-4" wx:if="{{answerComparison || feedback}}">
+    <view class="text-neutral-800 text-lg mb-3 font-medium">反馈结果</view>
+
+    <view class="answer-comparison" wx:if="{{answerComparison}}">
+      <view class="correct-answer">完整语句基准：{{answerComparison.correctAnswer}}</view>
+      <view class="user-answer">你的答案：{{answerComparison.userAnswer}}</view>
+      <view class="analysis">评分：{{answerComparison.score}} 分 | {{answerComparison.analysis}}</view>
+    </view>
+
+    <view class="feedback" wx:if="{{feedback}}">{{feedback}}</view>
+  </view>
+
+  <!-- 导航按钮 -->
+  <view class="navigation-buttons flex gap-2">
+    <button class="btn-outline flex-1 max-w-140 px-5 py-3" bindtap="prevItem">上一题</button>
+    <button class="btn-outline flex-1 max-w-140 px-5 py-3" bindtap="nextItem">下一题</button>
+  </view>
+
+  <!-- 提示弹窗 -->
+  <view class="toast {{toastType}}" wx:if="{{showToast}}" bindtap="hideToast">
+    {{toastMessage}}
+  </view>
+</view>

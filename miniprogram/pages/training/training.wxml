@@ -1,0 +1,10 @@
+<view class="page safe-page">
+  <view class="hero"><text class="stage">{{level}}</text><text class="title">口语康复训练</text><text class="subtitle">按自己的节奏完成，不必追求一次完美</text></view>
+  <view class="progress-card card"><view><text class="progress-label">阶段进度</text><view class="progress-value">{{progress}}<text class="unit">%</text></view></view><view class="progress-track"><view style="width: {{progress}}%"></view></view><text class="progress-desc" wx:if="{{total}}">已完成 {{completed}} / {{total}} 项训练</text><text class="progress-desc" wx:else>当前阶段暂无可统计题目</text></view>
+  <view class="section-title">选择训练内容</view>
+  <view class="practice-list">
+    <view class="practice-card card" bindtap="goToCombinedPractice"><view class="practice-icon blue"><view class="icon-glyph icon-mic"><view class="icon-detail"></view></view></view><view class="practice-copy"><text>词汇语音</text><text class="sub">听标准发音，完成录音评分</text></view><text class="arrow">›</text></view>
+    <view class="practice-card card" bindtap="goToSentencePractice"><view class="practice-icon green"><view class="icon-glyph icon-chat"><view class="icon-detail"></view></view></view><view class="practice-copy"><text>语句构建</text><text class="sub">练习连贯表达与自然停顿</text></view><text class="arrow">›</text></view>
+    <view class="practice-card card" bindtap="goToReport"><view class="practice-icon orange"><view class="icon-glyph icon-chart"><view class="icon-detail"></view></view></view><view class="practice-copy"><text>查看训练报告</text><text class="sub">了解优势与下一步建议</text></view><text class="arrow">›</text></view>
+  </view>
+</view>

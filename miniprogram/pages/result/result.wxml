@@ -1,0 +1,41 @@
+<view class="container">
+  <view class="result-header">
+    <text class="result-title">测试结果</text>
+    <view class="score-card">
+      <text class="score-value">{{score}}</text>
+      <text class="score-text">{{resultText}}</text>
+    </view>
+  </view>
+
+  <view class="result-details">
+    <view class="detail-item">
+      <text class="detail-label">测试类型</text>
+      <text class="detail-value">{{testType}}</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">正确题数</text>
+      <text class="detail-value">{{correctCount}}</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">总题数</text>
+      <text class="detail-value">{{totalCount}}</text>
+    </view>
+    <view class="detail-item">
+      <text class="detail-label">准确率</text>
+      <text class="detail-value">{{accuracy}}</text>
+    </view>
+  </view>
+
+  <view class="evaluation">
+    <text>{{evaluation}}</text>
+  </view>
+
+  <view class="action-buttons">
+    <button class="retry-btn" bindtap="retryTest">
+      重新测试
+    </button>
+    <button class="back-btn" bindtap="backToHome">
+      返回首页
+    </button>
+  </view>
+</view>

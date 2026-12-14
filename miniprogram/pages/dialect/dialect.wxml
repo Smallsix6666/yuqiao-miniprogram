@@ -1,0 +1,71 @@
+<view class="container">
+  <!-- 场景切换 -->
+  <view class="scene-tabs">
+    <view 
+      class="scene-tab {{currentScene === 'canteen' ? 'active' : ''}}"
+      data-scene="canteen"
+      bindtap="changeScene"
+    >
+      食堂场景
+    </view>
+    <view 
+      class="scene-tab {{currentScene === 'classroom' ? 'active' : ''}}"
+      data-scene="classroom"
+      bindtap="changeScene"
+    >
+      教室场景
+    </view>
+    <view 
+      class="scene-tab {{currentScene === 'dorm' ? 'active' : ''}}"
+      data-scene="dorm"
+      bindtap="changeScene"
+    >
+      宿舍场景
+    </view>
+  </view>
+
+  <!-- 方言类型选择 -->
+  <view class="voice-type-selector">
+    <view class="selector-title">选择方言:</view>
+    <view class="voice-types">
+      <view 
+        wx:for="{{voiceTypes}}" 
+        wx:key="value"
+        class="voice-type {{selectedVoice === item.value ? 'selected' : ''}}"
+        data-type="{{item.value}}"
+        bindtap="changeVoiceType"
+      >
+        {{item.name}}
+      </view>
+    </view>
+  </view>
+
+  <!-- 短语列表 -->
+  <view class="phrases-list">
+    <view class="phrase-item" wx:for="{{currentPhrases}}" wx:key="index">
+      <view class="phrase-mandarin">
+        <text class="label">普通话:</text>
+        <text>{{item.mandarin}}</text>
+      </view>
+      
+      <view class="phrase-dialect">
+        <text class="label">方言:</text>
+        <text>{{item.dialect || '点击转换按钮生成'}}</text>
+      </view>
+      
+      <button 
+        class="convert-btn"
+        data-index="{{index}}"
+        bindtap="convertAndPlay"
+        loading="{{isLoading}}"
+      >
+        转换并播放
+      </button>
+    </view>
+  </view>
+
+  <!-- 自定义转换按钮 -->
+  <button class="custom-convert-btn" bindtap="customConvert">
+    自定义文本转换
+  </button>
+</view>

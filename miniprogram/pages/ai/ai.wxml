@@ -1,0 +1,120 @@
+<!-- ai.wxml -->
+<view class="page-container">
+  <!-- 顶部导航栏 -->
+  <view class="navbar">
+    <view class="navbar-left">
+      <view><text class="nav-title">AI 康复助手</text><text class="nav-subtitle">口语练习与表达建议</text></view>
+    </view>
+    <view class="navbar-right">
+      <button class="nav-btn" bindtap="clearConversation">
+        <text class="nav-btn-text">清空</text>
+      </button>
+    </view>
+  </view>
+
+  <!-- 聊天内容区域 -->
+  <scroll-view 
+    class="chat-area" 
+    scroll-y="true"
+    scroll-with-animation="true"
+    scroll-top="{{scrollTop}}"
+    bindscrolltolower="loadMore"
+    enhanced="true"
+    show-scrollbar="true"
+  >
+    <view class="messages-container">
+      <!-- 动态消息列表 -->
+      <view 
+        wx:for="{{messages}}" 
+        wx:key="index" 
+        class="message {{item.isUser ? 'user-message' : 'ai-message'}}"
+      >
+        <view class="avatar-container">
+          <image 
+            wx:if="{{!item.isUser || userAvatar}}"
+            src="{{item.isUser ? userAvatar : aiAvatar}}" 
+            class="avatar"
+            mode="widthFix"
+          ></image>
+          <view wx:else class="avatar avatar-empty">我</view>
+        </view>
+        <view class="message-bubble">
+          <view class="bubble {{item.isUser ? 'user-chat-bubble' : 'ai-chat-bubble'}}">
+            <!-- 文本消息 -->
+            <text class="message-text" wx:if="{{item.type === 'text'}}">{{item.content}}</text>
+          </view>
+          <!-- AI回复添加发音按钮 -->
+          <view class="message-actions" wx:if="{{!item.isUser && item.type === 'text'}}">
+            <button
+              class="speak-btn {{playingAudioId === item.id ? 'playing' : ''}}"
+              bindtap="speakText"
+              data-text="{{item.content}}"
+              data-id="{{index}}"
+            >
+              <text>{{playingAudioId === index ? '⏹ 停止' : '🔊 发音'}}</text>
+            </button>
+          </view>
+          <text class="message-time">
+            {{item.isUser ? '我' : 'AI助手'}} · {{item.time}}
+          </text>
+        </view>
+      </view>
+
+      <!-- 加载状态 -->
+      <view class="message ai-message" wx:if="{{isLoading}}">
+        <view class="avatar-container">
+          <image 
+            src="{{aiAvatar}}" 
+            class="avatar"
+            mode="widthFix"
+          ></image>
+        </view>
+        <view class="message-bubble">
+          <view class="bubble ai-chat-bubble">
+            <view class="loading-dots">
+              <view class="dot"></view>
+              <view class="dot" style="animation-delay: 0.2s"></view>
+              <view class="dot" style="animation-delay: 0.4s"></view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 底部操作栏 -->
+  <view class="bottom-bar">
+    <view class="input-area">
+      <input 
+        type="text" 
+        placeholder="输入消息..." 
+        class="message-input"
+        value="{{inputText}}"
+        bindinput="onInputChange"
+        bindconfirm="sendText"
+        maxlength="1000"  
+        cursor-spacing="10"
+        placeholder-style="color:#999"  
+        confirm-type="send"
+      />
+      <button 
+        class="voice-btn {{isRecording ? 'recording' : ''}}"
+        bindtap="{{isRecording ? 'stopRecording' : 'startVoiceInput'}}"
+      >
+        <text class="voice-btn-icon">{{isRecording ? '⏹' : '🎤'}}</text>
+      </button>
+      <button 
+        class="send-btn"
+        bindtap="sendText"
+        disabled="{{isSendButtonDisabled}}"
+      >
+        <text class="send-btn-text">发送</text>
+      </button>
+    </view>
+  </view>
+  
+  <!-- 提示弹窗 -->
+  <view class="toast" wx:if="{{showToast}}">
+    <text>{{toastText}}</text>
+  </view>
+</view>

@@ -1,0 +1,34 @@
+.page { padding: 0 28rpx 50rpx; background: linear-gradient(180deg, #eaf0ff, #f5f7fb 430rpx); }
+.hero { padding: 58rpx 8rpx 42rpx; display: flex; flex-direction: column; }
+.stage { color: #3568f0; font-size: 24rpx; font-weight: 600; }
+.title { color: #172641; font-size: 42rpx; font-weight: 700; margin-top: 10rpx; }
+.subtitle { color: #748198; font-size: 24rpx; margin-top: 12rpx; }
+.progress-card { padding: 30rpx; }
+.progress-label { color: #6f7a8e; font-size: 24rpx; }
+.progress-value { color: #2858d3; font-size: 48rpx; font-weight: 700; margin-top: 8rpx; }
+.progress-value .unit { font-size: 25rpx; }
+.progress-track { height: 16rpx; border-radius: 10rpx; background: #edf1f7; overflow: hidden; margin-top: 20rpx; }
+.progress-track view { height: 100%; border-radius: 10rpx; background: linear-gradient(90deg, #6f96fb, #3568f0); }
+.progress-desc { display: block; color: #929aaa; font-size: 22rpx; margin-top: 12rpx; }
+.section-title { margin: 38rpx 6rpx 18rpx; font-size: 31rpx; font-weight: 700; color: #1b2945; }
+.practice-list { display: flex; flex-direction: column; gap: 18rpx; }
+.practice-card { min-height: 130rpx; padding: 22rpx 24rpx; display: flex; align-items: center; box-sizing: border-box; }
+.practice-icon { width: 72rpx; height: 72rpx; border-radius: 21rpx; display: flex; align-items: center; justify-content: center; }
+.practice-icon.blue { color: #3568f0; background: #eaf0ff; }
+.practice-icon.green { color: #18815e; background: #e7f7f0; }
+.practice-icon.orange { color: #d47717; background: #fff2e0; }
+.icon-glyph { position: relative; width: 38rpx; height: 38rpx; color: currentColor; box-sizing: border-box; }
+.icon-mic::before { content: ''; position: absolute; left: 12rpx; top: 1rpx; width: 14rpx; height: 23rpx; border: 4rpx solid currentColor; border-radius: 12rpx; box-sizing: border-box; }
+.icon-mic::after { content: ''; position: absolute; left: 6rpx; top: 11rpx; width: 26rpx; height: 18rpx; border: 4rpx solid currentColor; border-top: 0; border-radius: 0 0 16rpx 16rpx; box-sizing: border-box; }
+.icon-mic .icon-detail { position: absolute; left: 17rpx; bottom: 1rpx; width: 4rpx; height: 9rpx; border-radius: 4rpx; background: currentColor; }
+.icon-mic .icon-detail::after { content: ''; position: absolute; left: -7rpx; bottom: 0; width: 18rpx; height: 4rpx; border-radius: 4rpx; background: currentColor; }
+.icon-chat::before { content: ''; position: absolute; left: 2rpx; top: 3rpx; width: 31rpx; height: 24rpx; border: 4rpx solid currentColor; border-radius: 10rpx; box-sizing: border-box; }
+.icon-chat::after { content: ''; position: absolute; left: 9rpx; top: 23rpx; width: 10rpx; height: 10rpx; border-left: 4rpx solid currentColor; border-bottom: 4rpx solid currentColor; transform: skewY(-35deg); }
+.icon-chat .icon-detail, .icon-chat .icon-detail::after { content: ''; position: absolute; left: 10rpx; top: 12rpx; width: 15rpx; height: 3rpx; border-radius: 3rpx; background: currentColor; opacity: .72; }
+.icon-chat .icon-detail::after { left: 0; top: 7rpx; width: 10rpx; }
+.icon-chart::before { content: ''; position: absolute; left: 4rpx; bottom: 4rpx; width: 30rpx; height: 29rpx; border-left: 3rpx solid currentColor; border-bottom: 3rpx solid currentColor; box-sizing: border-box; opacity: .65; }
+.icon-chart::after { content: ''; position: absolute; left: 11rpx; bottom: 8rpx; width: 5rpx; height: 10rpx; border-radius: 3rpx 3rpx 0 0; background: currentColor; box-shadow: 9rpx -6rpx 0 currentColor, 18rpx -14rpx 0 currentColor; }
+.practice-copy { flex: 1; display: flex; flex-direction: column; margin-left: 20rpx; }
+.practice-copy text { color: #1d2b49; font-size: 28rpx; font-weight: 600; }
+.practice-copy .sub { color: #9098a8; font-size: 22rpx; margin-top: 6rpx; }
+.arrow { color: #a5adba; font-size: 40rpx; }

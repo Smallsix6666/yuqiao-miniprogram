@@ -1,0 +1,14 @@
+.page { padding: 20rpx 28rpx 48rpx; background: #f5f7fb; }
+.group-title { margin: 30rpx 8rpx 16rpx; color: #7b8597; font-size: 24rpx; }
+.settings-card { overflow: hidden; }
+.row { min-height: 112rpx; padding: 0 26rpx; display: flex; align-items: center; justify-content: space-between; border-bottom: 1rpx solid #edf0f5; box-sizing: border-box; }
+.row:last-child { border-bottom: 0; }
+.row view { display: flex; flex-direction: column; }
+.row text { color: #22304b; font-size: 28rpx; }
+.row .sub { color: #9098a8; font-size: 22rpx; margin-top: 6rpx; }
+.arrow { color: #a2aaba !important; font-size: 38rpx !important; }
+.password-card { padding: 12rpx 26rpx 26rpx; }
+.password-card input { height: 92rpx; border-bottom: 1rpx solid #edf0f5; font-size: 27rpx; }
+.password-card button { margin-top: 24rpx; background: #eaf0ff; color: #315fdc; border-radius: 20rpx; font-size: 27rpx; }
+.logout { margin-top: 38rpx; height: 92rpx; background: #fff; border: 1rpx solid #f0d8dc; color: #d94f5f; border-radius: 24rpx; font-size: 29rpx; }
+.version { text-align: center; color: #a1a9b8; font-size: 21rpx; margin-top: 28rpx; }

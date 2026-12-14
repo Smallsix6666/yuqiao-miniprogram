@@ -1,0 +1,40 @@
+.login-page { background: linear-gradient(160deg, #edf3ff 0%, #f8faff 55%, #eef7f5 100%); padding: 72rpx 36rpx 40rpx; }
+.hero { text-align: center; padding: 30rpx 0 46rpx; }
+.brand-mark { width: 132rpx; height: 132rpx; margin: 0 auto 22rpx; border-radius: 36rpx; background: #fff; box-shadow: 0 16rpx 38rpx rgba(53,104,240,.18); display: flex; align-items: center; justify-content: center; }
+.brand-mark image { width: 92rpx; height: 92rpx; }
+.brand-name { color: #1d315f; font-size: 48rpx; font-weight: 700; letter-spacing: 4rpx; }
+.brand-subtitle { color: #64708a; font-size: 26rpx; margin-top: 12rpx; }
+.login-card { padding: 44rpx 36rpx 38rpx; }
+.card-title { font-size: 38rpx; font-weight: 700; color: #17223b; }
+.card-desc { font-size: 25rpx; color: #7c8699; margin: 10rpx 0 34rpx; }
+.field { min-height: 94rpx; padding: 0 24rpx; margin-bottom: 20rpx; border: 2rpx solid #e3e8f2; border-radius: 22rpx; display: flex; align-items: center; background: #fbfcff; box-sizing: border-box; }
+.field:focus-within { border-color: #6d91f5; background: #fff; }
+.field image { width: 36rpx; height: 36rpx; margin-right: 18rpx; opacity: .72; }
+.field .eye { margin: 0 0 0 16rpx; }
+.field input { flex: 1; height: 92rpx; font-size: 29rpx; color: #17223b; }
+.helper-row { display: flex; justify-content: flex-end; color: #3568f0; font-size: 25rpx; margin: 2rpx 4rpx 28rpx; }
+.divider { display: flex; align-items: center; gap: 18rpx; color: #a1a9b8; font-size: 23rpx; margin: 30rpx 0 24rpx; }
+.divider view { height: 1rpx; background: #e5e9f1; flex: 1; }
+.wechat-button { height: 90rpx; border-radius: 22rpx; background: #f0faf5; color: #168a58; border: 1rpx solid #ccebdd; display: flex; align-items: center; justify-content: center; font-size: 29rpx; }
+.wechat-button image { width: 40rpx; height: 40rpx; margin-right: 14rpx; }
+.secondary-actions { text-align: center; color: #7a8497; margin-top: 36rpx; font-size: 27rpx; }
+.link { color: #3568f0; margin-left: 10rpx; font-weight: 600; }
+.admin-link { color: #8b94a7; text-align: center; font-size: 24rpx; margin-top: 28rpx; padding: 16rpx; }
+.profile-mask { position: fixed; z-index: 1000; inset: 0; padding: 40rpx; background: rgba(16, 27, 52, .56); display: flex; align-items: center; justify-content: center; box-sizing: border-box; }
+.profile-dialog { width: 100%; max-width: 620rpx; padding: 42rpx 36rpx 28rpx; border-radius: 32rpx; background: #fff; box-sizing: border-box; box-shadow: 0 26rpx 70rpx rgba(14, 28, 61, .22); }
+.profile-title { color: #17223b; font-size: 38rpx; font-weight: 700; text-align: center; }
+.profile-desc { margin: 16rpx 0 30rpx; color: #768197; font-size: 24rpx; line-height: 1.65; }
+.avatar-picker { min-height: 118rpx; padding: 16rpx 20rpx; border: 2rpx solid #e2e8f3; border-radius: 22rpx; background: #f8faff; display: flex; align-items: center; text-align: left; }
+.avatar-picker::after, .profile-skip::after { border: 0; }
+.avatar-picker image { width: 82rpx; height: 82rpx; margin-right: 20rpx; border-radius: 50%; background: #e9eef8; flex: none; }
+.empty-avatar { position: relative; width: 82rpx; height: 82rpx; margin-right: 20rpx; overflow: hidden; border-radius: 50%; background: linear-gradient(145deg, #eef2f8, #dfe6f1); flex: none !important; }
+.empty-avatar-head { position: absolute; width: 25rpx; height: 25rpx; left: 29rpx; top: 16rpx; border-radius: 50%; background: #9ca9bd; }
+.empty-avatar-body { position: absolute; width: 52rpx; height: 34rpx; left: 15rpx; bottom: 8rpx; border-radius: 30rpx 30rpx 14rpx 14rpx; background: #9ca9bd; }
+.avatar-picker view { display: flex; flex-direction: column; }
+.avatar-label { color: #263550; font-size: 28rpx; font-weight: 600; }
+.avatar-hint { margin-top: 6rpx; color: #8a94a7; font-size: 22rpx; }
+.nickname-field { min-height: 94rpx; margin-top: 20rpx; padding: 0 22rpx; border: 2rpx solid #e2e8f3; border-radius: 22rpx; display: flex; align-items: center; box-sizing: border-box; }
+.nickname-field text { width: 90rpx; color: #46536a; font-size: 27rpx; }
+.nickname-field input { flex: 1; height: 90rpx; color: #17223b; font-size: 28rpx; }
+.profile-save { margin-top: 28rpx; }
+.profile-skip { height: 72rpx; margin-top: 10rpx; color: #7b8597; background: transparent; font-size: 25rpx; line-height: 72rpx; }

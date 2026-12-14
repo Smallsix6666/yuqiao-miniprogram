@@ -1,0 +1,11 @@
+<view class="admin-background">
+    <view class="admin-container">
+        <view class="admin-logo">管理员控制台</view>
+        <view class="admin-form">
+            <input type="text" placeholder="管理员账号" bindinput="onUsernameInput" class="admin-input-field" />
+            <input type="password" placeholder="管理员密码" bindinput="onPasswordInput" class="admin-input-field" />
+            <button bindtap="adminLogin" class="admin-login-btn">管理员登录</button>
+            <view class="back-to-user" bindtap="backToUserLogin">返回用户登录</view>
+        </view>
+    </view>
+</view>

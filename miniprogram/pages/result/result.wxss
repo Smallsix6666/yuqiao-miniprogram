@@ -1,0 +1,121 @@
+.container {
+  padding: 30rpx;
+  height: 100vh;
+  box-sizing: border-box;
+  background-color: #f8f8f8;
+}
+
+.result-header {
+  margin-bottom: 60rpx;
+}
+
+.result-title {
+  font-size: 44rpx;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+  margin-bottom: 40rpx;
+}
+
+.score-card {
+  width: 500rpx;
+  height: 240rpx;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
+  border-radius: 24rpx;
+  box-shadow: 0 15rpx 30rpx rgba(255, 107, 107, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-value {
+  font-size: 60rpx;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 10rpx;
+}
+
+.score-text {
+  font-size: 36rpx;
+  color: white;
+  opacity: 0.8;
+}
+
+.result-details {
+  background-color: white;
+  border-radius: 20rpx;
+  box-shadow: 0 5rpx 20rpx rgba(0, 0, 0, 0.08);
+  padding: 30rpx 40rpx;
+  margin-bottom: 60rpx;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  padding: 25rpx 0;
+  border-bottom: 2rpx solid #f0f0f0;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  width: 240rpx;
+  font-size: 32rpx;
+  color: #666;
+}
+
+.detail-value {
+  font-size: 32rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+.evaluation {
+  background-color: rgba(255, 235, 59, 0.1);
+  border-radius: 20rpx;
+  padding: 30rpx 40rpx;
+  margin-bottom: 60rpx;
+}
+
+.evaluation text {
+  font-size: 32rpx;
+  color: #333;
+  line-height: 1.6;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  padding: 0 40rpx;
+}
+
+.retry-btn, .back-btn {
+  height: 90rpx;
+  border-radius: 45rpx;
+  font-size: 32rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30rpx;
+  transition: all 0.3s ease;
+}
+
+.retry-btn {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+  box-shadow: 0 10rpx 30rpx rgba(0, 242, 254, 0.3);
+}
+
+.back-btn {
+  background-color: white;
+  color: #666;
+  border: 2rpx solid #e0e0e0;
+}
+
+.retry-btn:active, .back-btn:active {
+  transform: scale(0.98);
+}

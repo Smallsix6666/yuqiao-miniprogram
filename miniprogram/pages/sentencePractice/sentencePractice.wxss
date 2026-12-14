@@ -1,0 +1,388 @@
+.container {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  padding: 20rpx 30rpx 30rpx;
+  box-sizing: border-box;
+}
+
+/* 标题容器 */
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 40rpx;
+  padding-top: 20rpx;
+}
+
+.title-area {
+  text-align: center;
+  flex: 1;
+}
+
+.main-title {
+  font-size: 42rpx;
+  font-weight: bold;
+  color: #165DFF;
+  margin-bottom: 10rpx;
+}
+
+.sub-title {
+  font-size: 26rpx;
+  color: #6B7280;
+  margin-bottom: 60rpx;
+  margin-top: 30rpx;
+}
+
+/* 题目内容样式 */
+.bg-neutral-50 {
+  background-color: #f9fafb;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+
+.rounded-xl {
+  border-radius: 20rpx;
+}
+
+.p-5 {
+  padding: 30rpx;
+}
+
+.mb-4 {
+  margin-bottom: 24rpx;
+}
+
+.text-neutral-800 {
+  color: #1F2937;
+}
+
+.text-lg {
+  font-size: 28rpx;
+}
+
+.mb-3 {
+  margin-bottom: 18rpx;
+}
+
+/* 缩写语句样式（橙色标识） */
+.abbreviation-sentence {
+  font-size: 28rpx;
+  color: #1F2937;
+  padding: 20rpx;
+  background-color: rgba(245, 158, 11, 0.05);
+  border-left: 4rpx solid #f59e0b;
+  border-radius: 12rpx;
+  line-height: 1.6;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 完整语句样式（蓝色标识） */
+.full-sentence-example {
+  font-size: 26rpx;
+  color: #4B5563;
+  padding: 20rpx;
+  background-color: rgba(22, 93, 255, 0.05);
+  border-left: 4rpx solid #165DFF;
+  border-radius: 12rpx;
+  line-height: 1.6;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 输入区域样式 */
+.input-area {
+  margin-bottom: 36rpx;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.w-full {
+  width: 98%;
+}
+
+.p-4 {
+  padding: 24rpx;
+}
+
+.border {
+  border-width: 1rpx;
+  border-style: solid;
+}
+
+.border-neutral-300 {
+  border-color: #9CA3AF;
+}
+
+.rounded-lg {
+  border-radius: 16rpx;
+}
+
+.input-focus:focus {
+  border-color: #165DFF;
+  box-shadow: 0 0 0 4rpx rgba(22, 93, 255, 0.2);
+  outline: none;
+}
+
+.resize-none {
+  resize: none;
+}
+
+.large-input {
+  height: 280rpx;
+  font-size: 28rpx;
+  line-height: 1.6;
+  padding: 30rpx;
+  min-height: 280rpx;
+}
+
+/* 操作按钮区域 */
+.function-buttons {
+  margin-bottom: 36rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24rpx;
+  justify-content: center;
+}
+
+/* 麦克风按钮 */
+.btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  border: 2rpx solid #E5E7EB;
+  background-color: transparent;
+}
+
+.btn-icon .text-xl {
+  font-size: 50rpx;
+}
+
+.recording-indicator {
+  position: absolute;
+  top: -8rpx;
+  right: -8rpx;
+  width: 30rpx;
+  height: 30rpx;
+  border-radius: 50%;
+  background-color: #ef4444;
+}
+
+.hidden {
+  display: none;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* 按钮样式：统一蓝色 */
+.btn-primary {
+  background-color: #5a9cd6;
+  color: white;
+  font-weight: 500;
+  padding: 18rpx 36rpx;
+  border-radius: 16rpx;
+  transition: all 300ms ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #4a8cc6;
+}
+
+.btn-outline {
+  border: 1rpx solid #D1D5DB;
+  color: #4B5563;
+  font-weight: 500;
+  padding: 18rpx 36rpx;
+  border-radius: 16rpx;
+  background-color: transparent;
+}
+
+.btn-outline:hover {
+  border-color: #165DFF;
+  color: #165DFF;
+}
+
+/* 上一题/下一题按钮：统一蓝色 */
+.btn-outline:first-child {
+  background: #5a9cd6;
+  color: white;
+  border: none;
+}
+
+.btn-outline:first-child:hover {
+  background: #4a8cc6;
+}
+
+/* 下一题按钮：统一蓝色 */
+.btn-outline:nth-child(2) {
+  background: #5a9cd6;
+  color: white;
+  border: none;
+}
+
+.btn-outline:nth-child(2):hover {
+  background: #4a8cc6;
+}
+
+/* 导航按钮样式 */
+.navigation-buttons {
+  margin-top: auto;
+  padding-top: 24rpx;
+  display: flex;
+  gap: 30rpx;
+  margin-bottom: 120rpx;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.gap-2 {
+  gap: 20rpx;
+}
+
+.max-w-140 {
+  max-width: 280rpx;
+}
+
+.px-5 {
+  padding-left: 30rpx;
+  padding-right: 30rpx;
+}
+
+.py-3 {
+  padding-top: 18rpx;
+  padding-bottom: 18rpx;
+}
+
+/* 反馈区域样式 */
+.answer-comparison, .feedback {
+  white-space: pre-line;
+  font-size: 24rpx;
+}
+
+.correct-answer {
+  color: #10b981;
+  margin-bottom: 12rpx;
+}
+
+.user-answer {
+  color: #64748b;
+  margin-bottom: 12rpx;
+}
+
+.analysis {
+  color: #f97316;
+}
+
+/* 提示弹窗样式 */
+.toast {
+  position: fixed;
+  bottom: 60rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 20rpx 30rpx;
+  border-radius: 10rpx;
+  color: white;
+  font-size: 28rpx;
+  z-index: 1000;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards, fadeOut 0.3s 3s forwards;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeOut { from { opacity: 1; } to { opacity: 0; } }
+
+.toast.info { background-color: #374151; }
+.toast.success { background-color: #36D399; }
+.toast.warning { background-color: #f59e0b; }
+.toast.error { background-color: #ef4444; }
+
+/* 手环状态样式 */
+.wristband-status {
+  background-color: #f0f9ff;
+  border: 2rpx solid #0ea5e9;
+  border-radius: 20rpx;
+  padding: 25rpx;
+  margin-bottom: 36rpx;
+  box-shadow: 0 4rpx 16rpx rgba(14, 165, 233, 0.15);
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding-bottom: 15rpx;
+  border-bottom: 1rpx solid #e0e0e0;
+}
+
+.status-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #0ea5e9;
+}
+
+.status-badge {
+  font-size: 24rpx;
+  padding: 6rpx 16rpx;
+  background-color: #10b981;
+  color: #fff;
+  border-radius: 20rpx;
+}
+
+.status-content {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15rpx;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.status-label {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 8rpx;
+}
+
+.status-value {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #0ea5e9;
+}
+
+.realtime-feedback {
+  background-color: #fef3c7;
+  padding: 15rpx;
+  border-radius: 12rpx;
+  margin-top: 10rpx;
+}
+
+.feedback-text {
+  font-size: 26rpx;
+  color: #d97706;
+  line-height: 1.6;
+}
+

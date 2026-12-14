@@ -1,0 +1,45 @@
+<view class="background">
+  <view class="container">
+    <!-- 题目进度显示 -->
+    <view class="progress-text text-center mb-6">
+      题目进度 {{currentIndex + 1}}/{{selectedItems.length}}
+    </view>
+
+    <view class="vocabulary-section">
+      <!-- 图片展示 - 固定尺寸 -->
+      <view class="image-wrapper">
+        <image 
+          src="{{practiceItem.imageFileID}}" 
+          mode="aspectFill" 
+          class="vocabulary-image"
+        ></image>
+      </view>
+    </view>
+
+    <!-- 输入区域 - 固定位置 -->
+    <view class="input-section">
+      <input 
+        type="text" 
+        placeholder="请输入图片对应的词汇..." 
+        bindinput="onInputChange"
+        value="{{userInput}}"
+        class="answer-input"
+      />
+    </view>
+    
+    <!-- 提交按钮 -->
+    <button bindtap="submitAnswer" class="submit-btn mt-4">提交答案</button>
+    
+    <!-- 评估结果 -->
+    <view class="result-section mt-4" wx:if="{{showResult}}">
+      <view class="accuracy">准确度: {{accuracy}}%</view>
+      <view class="feedback">{{feedback}}</view>
+    </view>
+    
+    <!-- 上一题/下一题按钮 -->
+    <view class="arrow-buttons mt-8">
+      <button bindtap="prevItem" class="prev-next-btn prev-btn">上一题</button>
+      <button bindtap="nextItem" class="prev-next-btn next-btn">下一题</button>
+    </view>
+  </view>
+</view>

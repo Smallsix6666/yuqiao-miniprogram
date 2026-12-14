@@ -1,0 +1,6 @@
+.document { padding: 42rpx 36rpx 70rpx; background: #fff; }
+.title { font-size: 44rpx; font-weight: 700; color: #17223b; }
+.updated { color: #8d96a8; font-size: 23rpx; margin: 12rpx 0 42rpx; }
+.section { margin-bottom: 34rpx; display: flex; flex-direction: column; color: #4f5b70; font-size: 27rpx; line-height: 1.85; }
+.heading { color: #1e2d49; font-weight: 700; font-size: 30rpx; margin-bottom: 10rpx; }
+.notice { background: #fff6e8; border-left: 6rpx solid #e99a32; color: #7b5a2b; border-radius: 16rpx; padding: 24rpx; font-size: 25rpx; line-height: 1.7; }

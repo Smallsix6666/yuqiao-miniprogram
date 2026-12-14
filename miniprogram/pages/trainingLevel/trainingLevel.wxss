@@ -1,0 +1,18 @@
+.page { padding: 0 28rpx 50rpx; background: linear-gradient(180deg, #eaf0ff 0, #f5f7fb 420rpx); }
+.hero { padding: 64rpx 8rpx 46rpx; }
+.eyebrow { color: #3568f0; font-size: 24rpx; font-weight: 600; }
+.title { color: #182641; font-size: 42rpx; font-weight: 700; margin-top: 12rpx; }
+.subtitle { color: #718098; font-size: 25rpx; line-height: 1.65; margin-top: 16rpx; max-width: 590rpx; }
+.levels { display: flex; flex-direction: column; gap: 20rpx; }
+.level-card { min-height: 174rpx; padding: 26rpx; display: flex; align-items: center; box-sizing: border-box; }
+.badge { width: 86rpx; height: 86rpx; border-radius: 26rpx; display: flex; align-items: center; justify-content: center; font-size: 30rpx; font-weight: 700; }
+.beginner .badge { background: #e8f7f1; color: #19815f; }
+.intermediate .badge { background: #eaf0ff; color: #315fdc; }
+.advanced .badge { background: #fff1e1; color: #d27516; }
+.copy { flex: 1; display: flex; flex-direction: column; margin-left: 24rpx; }
+.name { color: #1b2945; font-size: 31rpx; font-weight: 700; }
+.desc { color: #657187; font-size: 24rpx; margin-top: 7rpx; }
+.meta { color: #9aa2b1; font-size: 21rpx; margin-top: 9rpx; }
+.arrow { color: #a5adba; font-size: 42rpx; }
+.tip { margin-top: 28rpx; padding: 25rpx; border-radius: 22rpx; background: #fff8ea; color: #76613f; font-size: 23rpx; line-height: 1.65; display: flex; flex-direction: column; }
+.tip-title { font-weight: 700; color: #9a6a23; margin-bottom: 6rpx; }

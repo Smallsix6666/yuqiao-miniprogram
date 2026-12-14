@@ -1,0 +1,55 @@
+<view class="profile-page safe-page">
+  <view class="profile-hero">
+    <view class="hero-actions"><text>个人中心</text><view bindtap="goSettings">设置</view></view>
+    <view class="identity" bindtap="goProfile">
+      <image wx:if="{{user.avatarUrl}}" class="avatar" src="{{user.avatarUrl}}" mode="aspectFill" />
+      <view wx:else class="avatar avatar-placeholder"><view class="avatar-head"></view><view class="avatar-body"></view></view>
+      <view class="identity-copy">
+        <view class="name-row"><text class="name">{{user.nickName}}</text><text class="edit">编辑资料 ›</text></view>
+        <view class="slogan">{{user.slogan}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="content">
+    <view class="stats-card card">
+      <view class="stat"><text class="number">{{stats.completed}}</text><text>完成训练</text></view>
+      <view class="divider"></view>
+      <view class="stat"><text class="number">{{stats.consecutiveDays}}</text><text>连续打卡</text></view>
+      <view class="divider"></view>
+      <view class="stat"><text class="number">{{stats.totalCheckInDays || 0}}</text><text>累计打卡</text></view>
+      <view class="divider"></view>
+      <view class="stat"><text class="number">{{stats.averageScore}}</text><text>平均得分</text></view>
+    </view>
+
+    <view class="section-title"><text>能力概览</text><text class="section-note">最近一次有效测评</text></view>
+    <view class="ability-card card" wx:if="{{latestReport}}">
+      <view class="overall">
+        <view class="score-ring"><text>{{latestReport.averageScore}}</text><text class="sub">综合分</text></view>
+        <view class="overall-copy"><text class="overall-title">训练表现</text><text class="overall-desc">已完成 {{latestReport.completedCount || 0}} 项测评</text></view>
+      </view>
+      <view class="score-list">
+        <view class="score-row" wx:for="{{scoreItems}}" wx:key="key">
+          <text class="score-label">{{item.label}}</text>
+          <view class="score-track"><view class="score-fill" style="width: {{item.value}}%"></view></view>
+          <text class="score-value">{{item.value}}</text>
+        </view>
+      </view>
+      <view class="recommendation"><text class="recommendation-title">本周建议</text><text>{{recommendation}}</text></view>
+    </view>
+
+    <view class="empty card" wx:else>
+      <view class="empty-icon">↗</view>
+      <view class="empty-title">还没有测评报告</view>
+      <view class="empty-desc">完成词汇或语句训练后，将自动生成能力分析。</view>
+      <button class="empty-action" bindtap="startTraining">开始第一次训练</button>
+    </view>
+
+    <view class="section-title"><text>更多服务</text></view>
+    <view class="menu card">
+      <view class="menu-row" bindtap="goProfile"><view class="menu-icon blue">人</view><view class="menu-copy"><text>个人资料</text><text class="sub">昵称、头像与康复目标</text></view><text class="arrow">›</text></view>
+      <view class="menu-row" bindtap="goWristband"><view class="menu-icon green">环</view><view class="menu-copy"><text>康复手环</text><text class="sub">连接设备与查看状态</text></view><text class="arrow">›</text></view>
+      <view class="menu-row" bindtap="goSettings"><view class="menu-icon orange">设</view><view class="menu-copy"><text>设置与隐私</text><text class="sub">权限、协议与账号管理</text></view><text class="arrow">›</text></view>
+    </view>
+  </view>
+</view>

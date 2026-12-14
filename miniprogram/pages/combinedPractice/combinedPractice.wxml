@@ -1,0 +1,61 @@
+<view class="container">
+  <!-- 头部标题 -->
+  <view class="header">
+    <text class="page-title">词汇学习</text>
+    <text wx:if="{{selectedItems.length}}" class="page-progress">第 {{currentIndex + 1}} / {{selectedItems.length}} 个</text>
+  </view>
+
+  <!-- 词汇核心区域 -->
+  <view class="vocab-section">
+    <!-- 词汇+拼音+发音（关键：外层view绑定事件，图片继承样式） -->
+    <view class="vocab-item">
+      <text class="vocab-word">{{practiceItem.word}}</text>
+      <text class="vocab-pinyin">{{practiceItem.pronunciation}}</text>
+      <!-- 外层 .audio-btn 绑定 playWechatTTS，点击区域更大更可靠 -->
+      <view class="audio-btn" bindtap="playWechatTTS">
+        <image src="/images/voice1.jpg" mode="aspectFit" />
+      </view>
+    </view>
+
+    <!-- 词汇图片：固定容器 -->
+    <view class="image-container" wx:if="{{practiceItem.word}}">
+      <image 
+        wx:if="{{practiceItem.displayImage}}"
+        src="{{practiceItem.displayImage}}" 
+        mode="aspectFill" 
+        class="vocab-image"
+        bindload="onImageLoad"
+        binderror="onImageError"
+      />
+      <view wx:else class="image-unavailable">
+        <text>{{imageError ? '原配图加载失败' : '该词汇未配置图片'}}</text>
+      </view>
+    </view>
+
+    <!-- 录音按钮 -->
+    <button bindtap="toggleRecording" disabled="{{isProcessing || !practiceItem.word}}" class="record-btn {{isRecording ? 'recording' : ''}} {{isProcessing ? 'processing' : ''}}">
+      {{isProcessing ? '处理中' : (isRecording ? '停止录音' : '开始录音')}}
+    </button>
+    <text class="record-hint">{{recordHint}}</text>
+
+    <!-- 分析结果区域 -->
+    <view class="result-section" wx:if="{{showResult && feedback}}">
+      <view class="result-item">
+        <text>发音准确度</text>
+        <text class="score">{{pronunciationScore}}分</text>
+        <view class="progress-bar">
+          <view class="progress" style="width: {{pronunciationScore}}%;"></view>
+        </view>
+        <text class="feedback">{{pronunciationFeedback}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{!loadingItems && !practiceItem.word}}" class="empty-state">暂无练习词汇，请先在数据库导入题库。</view>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="action-bar">
+    <button bindtap="prevItem" class="action-btn">上一个</button>
+    <button bindtap="nextItem" class="action-btn">下一个</button>
+  </view>
+</view>

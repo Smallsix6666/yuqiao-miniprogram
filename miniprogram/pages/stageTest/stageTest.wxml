@@ -1,0 +1,34 @@
+<view class="page safe-page">
+  <block wx:if="{{!testCompleted}}">
+    <view class="header"><text class="eyebrow">{{level === 'beginner' ? '初级' : '中级'}}综合测评</text><text class="title">跟随文字清晰朗读</text><text class="subtitle">在安静环境中，按住按钮开始录音</text></view>
+    <view class="progress-row"><text>第 {{currentIndex + 1}} / {{questions.length || 0}} 题</text><text>测评进度</text></view>
+    <view class="progress-track"><view style="width: {{questions.length ? (currentIndex + 1) * 100 / questions.length : 0}}%"></view></view>
+
+    <view class="question-card card" wx:if="{{questions.length}}">
+      <view class="question-type">{{questions[currentIndex].type === 'vocabulary' ? '词汇朗读' : '语句朗读'}}</view>
+      <view class="question-text">{{questions[currentIndex].type === 'vocabulary' ? questions[currentIndex].word : questions[currentIndex].sentence}}</view>
+      <view class="hint">先默读一遍，再用自然语速朗读</view>
+    </view>
+    <view class="empty card" wx:else>题库暂无内容，请联系管理员添加测试题。</view>
+
+    <view class="feedback card" wx:if="{{feedback}}"><view class="feedback-title">本题反馈</view><text>{{feedback}}</text></view>
+
+    <view class="recording-section" wx:if="{{questions.length}}">
+      <button class="record-btn {{isRecording ? 'recording' : ''}}" bindtouchstart="startRecording" bindtouchend="stopRecording"><view class="record-dot"></view><text>{{isRecording ? '松开结束' : '按住朗读'}}</text></button>
+      <text class="record-tip">最长录音 30 秒</text>
+    </view>
+    <button class="next-btn" bindtap="nextQuestion" wx:if="{{currentIndex < questions.length - 1 && feedback}}">下一题</button>
+  </block>
+
+  <block wx:else>
+    <view class="result-hero"><text class="result-label">测评完成</text><view class="result-score">{{totalScore}}<text class="unit">分</text></view><text class="result-desc">每一次认真练习都值得肯定</text></view>
+    <view class="result-card card">
+      <view class="result-row"><text>发音准确度</text><text>{{averageAccuracy}}</text></view>
+      <view class="result-row"><text>发音综合评分</text><text>{{averagePronunciation}}</text></view>
+      <view class="advice"><text class="advice-title">节奏建议</text><text>{{pauseAnalysisSummary}}</text></view>
+      <view class="advice"><text class="advice-title">辅助观察</text><text>{{facialRecognitionSummary}}</text></view>
+    </view>
+    <button class="primary-button report-btn" bindtap="viewReport">查看完整报告</button>
+    <button class="restart-btn" bindtap="restartTest">重新测试</button>
+  </block>
+</view>

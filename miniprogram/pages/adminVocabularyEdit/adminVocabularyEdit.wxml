@@ -1,0 +1,34 @@
+<view class="edit-container">
+    <view class="edit-form">
+        <view class="form-group">
+            <text class="label">单词</text>
+            <input class="input-area" 
+                   placeholder="请输入单词"
+                   value="{{word}}"
+                   bindinput="onWordInput" />
+        </view>
+
+        <view class="form-group">
+            <text class="label">拼音</text>
+            <input class="input-area"
+                   placeholder="请输入拼音"
+                   value="{{pronunciation}}"
+                   bindinput="onPronunciationInput" />
+        </view>
+
+        <view class="form-group">
+            <text class="label">难度等级</text>
+            <view class="difficulty-selector">
+                <view wx:for="{{difficultyText}}" 
+                      wx:key="*this" 
+                      class="difficulty-option {{difficulty === index ? 'active' : ''}}"
+                      bindtap="setDifficulty" 
+                      data-level="{{index}}">
+                    {{item}}
+                </view>
+            </view>
+        </view>
+
+        <button class="save-btn" bindtap="saveQuestion">{{isEdit ? '保存修改' : '添加题目'}}</button>
+    </view>
+</view>

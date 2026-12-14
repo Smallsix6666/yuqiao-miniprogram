@@ -1,0 +1,7 @@
+[
+  { "_id": "seed_vocab_001", "word": "你好", "pronunciation": "nǐ hǎo", "level": "初级", "imageFileID": "/images/doctor.png" },
+  { "_id": "seed_vocab_002", "word": "谢谢", "pronunciation": "xiè xie", "level": "初级", "imageFileID": "/images/doctor.png" },
+  { "_id": "seed_vocab_003", "word": "喝水", "pronunciation": "hē shuǐ", "level": "初级", "imageFileID": "/images/doctor.png" },
+  { "_id": "seed_vocab_004", "word": "休息", "pronunciation": "xiū xi", "level": "初级", "imageFileID": "/images/doctor.png" },
+  { "_id": "seed_vocab_005", "word": "图书馆", "pronunciation": "tú shū guǎn", "level": "中级", "imageFileID": "/images/doctor.png" }
+]

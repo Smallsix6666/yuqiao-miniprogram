@@ -1,0 +1,101 @@
+﻿_id,number,word,pronunciation,level,filename,cloudPath,imageFileID
+a0bcc5a1690216cf00a2eaa239e0424c,9,衣服,yī fú,初级,yifu.jpg,vocabulary-images/yifu.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yifu.jpg
+a0bcc5a1690216cf00a2ea9d1eac1b19,4,奶奶,nǎi nǎi,初级,nainai.jpg,vocabulary-images/nainai.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/nainai.jpg
+a0bcc5a1690216cf00a2ea9f01720845,6,香蕉,xiāng jiāo,初级,xiangjiao.jpg,vocabulary-images/xiangjiao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiangjiao.jpg
+a0bcc5a1690216cf00a2ea9e6f8afcc1,5,苹果,píng guǒ,初级,pingguo.jpg,vocabulary-images/pingguo.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/pingguo.jpg
+a0bcc5a1690216cf00a2eaa57a54f896,12,桌子,zhuō zi,初级,zhuozi.jpg,vocabulary-images/zhuozi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/zhuozi.jpg
+a0bcc5a1690216cf00a2eaa92c313c1f,16,月亮,yuè liàng,初级,yueliang.jpg,vocabulary-images/yueliang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yueliang.jpg
+a0bcc5a1690216cf00a2eabb0bc54e09,14,裙子,qún zi,中级,qunzi.jpg,vocabulary-images/qunzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/qunzi.jpg
+a0bcc5a1690216cf00a2eaa36d5c5244,10,鞋子,xié zi,初级,xiezi.jpg,vocabulary-images/xiezi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiezi.jpg
+a0bcc5a1690216cf00a2ea9c68bb694c,3,爷爷,yé yé,初级,yeye.jpg,vocabulary-images/yeye.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yeye.jpg
+a0bcc5a1690216cf00a2eaad1f329740,20,雨伞,yǔ sǎn,初级,yusan.jpg,vocabulary-images/yusan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yusan.jpg
+a0bcc5a1690216cf00a2ea9a3b4f7386,1,爸爸,bà bà,初级,baba.jpg,vocabulary-images/baba.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/baba.jpg
+a0bcc5a1690216cf00a2eaca47ff0962,29,邮局,yóu jú,中级,youju.jpg,vocabulary-images/youju.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/youju.jpg
+a0bcc5a1690216cf00a2ead22e041611,7,扫描仪,sǎo miáo yí,高级,saomiaoyi.jpg,vocabulary-images/saomiaoyi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/saomiaoyi.jpg
+a0bcc5a1690216cf00a2ead569c9937e,10,充电器,chōng diàn qì,高级,chongdianqi.jpg,vocabulary-images/chongdianqi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chongdianqi.jpg
+a0bcc5a1690216cf00a2eaa13705dcb6,8,米饭,mǐ fàn,初级,mifan.jpg,vocabulary-images/mifan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/mifan.jpg
+a0bcc5a1690216cf00a2ea9b1782d812,2,妈妈,mā mā,初级,mama.jpg,vocabulary-images/mama.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/mama.jpg
+a0bcc5a1690216cf00a2eabd544898c1,16,书架,shū jià,中级,shujia.jpg,vocabulary-images/shujia.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shujia.jpg
+a0bcc5a1690216cf00a2eab140824230,4,卫生间,wèi shēng jiān,中级,weishengjian.jpg,vocabulary-images/weishengjian.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/weishengjian.jpg
+a0bcc5a1690216cf00a2eac6309c3fbf,25,银行,yín háng,中级,yinhang.jpg,vocabulary-images/yinhang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yinhang.jpg
+a0bcc5a1690216cf00a2eaa632508db0,13,椅子,yǐ zi,初级,yizi.jpg,vocabulary-images/yizi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yizi.jpg
+a0bcc5a1690216cf00a2eaac66af54b4,19,飞机,fēi jī,初级,feiji.jpg,vocabulary-images/feiji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/feiji.jpg
+a0bcc5a1690216cf00a2eab867e5c89d,11,手套,shǒu tào,中级,shoutao.jpg,vocabulary-images/shoutao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shoutao.jpg
+a0bcc5a1690216cf00a2eac37153ff08,22,学校,xué xiào,中级,xuexiao.jpg,vocabulary-images/xuexiao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xuexiao.jpg
+a0bcc5a1690216cf00a2eab05d565a11,3,客厅,kè tīng,中级,keting.jpg,vocabulary-images/keting.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/keting.jpg
+a0bcc5a1690216cf00a2eab644943eeb,9,书包,shū bāo,中级,shubao.jpg,vocabulary-images/shubao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shubao.jpg
+a0bcc5a1690216cf00a2eaae5decd92a,1,厨房,chú fáng,中级,chufang.jpg,vocabulary-images/chufang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chufang.jpg
+a0bcc5a1690216cf00a2eabe775af673,17,窗户,chuāng hù,中级,chuanghu.jpg,vocabulary-images/chuanghu.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chuanghu.jpg
+a0bcc5a1690216cf00a2eaa04633d5a7,7,水杯,shuǐ bēi,初级,shuibei.jpg,vocabulary-images/shuibei.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shuibei.jpg
+a0bcc5a1690216cf00a2eab23c27b45c,5,冰箱,bīng xiāng,中级,bingxiang.jpg,vocabulary-images/bingxiang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/bingxiang.jpg
+a0bcc5a1690216cf00a2eab3360b06ea,6,空调,kōng tiáo,中级,kongtiao.jpg,vocabulary-images/kongtiao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kongtiao.jpg
+a0bcc5a1690216cf00a2eab753d67ee0,10,眼镜,yǎn jìng,中级,yanjing.jpg,vocabulary-images/yanjing.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yanjing.jpg
+a0bcc5a1690216cf00a2eac462516206,23,超市,chāo shì,中级,chaoshi.jpg,vocabulary-images/chaoshi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chaoshi.jpg
+a0bcc5a1690216cf00a2ead86d3c689b,13,键盘,jiàn pán,高级,jianpan.jpg,vocabulary-images/jianpan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/jianpan.jpg
+a0bcc5a1690216cf00a2eac03b1d019b,19,地板,dì bǎn,中级,diban.jpg,vocabulary-images/diban.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/diban.jpg
+a0bcc5a1690216cf00a2eac25e70864f,21,医院,yī yuàn,中级,yiyuan.jpg,vocabulary-images/yiyuan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yiyuan.jpg
+a0bcc5a1690216cf00a2ead61c212870,11,耳机,ěr jī,高级,erji.jpg,vocabulary-images/erji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/erji.jpg
+a0bcc5a1690216cf00a2eaa40b3e26db,11,床,chuáng,初级,chuang.jpg,vocabulary-images/chuang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chuang.jpg
+a0bcc5a1690216cf00a2eac106e63f01,20,天花板,tiān huā bǎn,中级,tianhuaban.jpg,vocabulary-images/tianhuaban.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tianhuaban.jpg
+a0bcc5a1690216cf00a2eaaf57deb300,2,卧室,wò shì,中级,woshi.jpg,vocabulary-images/woshi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/woshi.jpg
+a0bcc5a1690216cf00a2eacc6abf3217,1,微波炉,wēi bō lú,高级,weibolu.jpg,vocabulary-images/weibolu.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/weibolu.jpg
+a0bcc5a1690216cf00a2eac90267f487,28,图书馆,tú shū guǎn,中级,tushuguan.jpg,vocabulary-images/tushuguan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tushuguan.jpg
+a0bcc5a1690216cf00a2ead91300bfb3,14,鼠标,shǔ biāo,高级,shubiao.jpg,vocabulary-images/shubiao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shubiao.jpg
+a0bcc5a1690216cf00a2eab93563bbdf,12,帽子,mào zi,中级,maozi.jpg,vocabulary-images/maozi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/maozi.jpg
+a0bcc5a1690216cf00a2eac85bd186f1,27,电影院,diàn yǐng yuàn,中级,dianyingyuan.jpg,vocabulary-images/dianyingyuan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dianyingyuan.jpg
+a0bcc5a1690216cf00a2eacd0997d60d,2,烤箱,kǎo xiāng,高级,kaoxiang.jpg,vocabulary-images/kaoxiang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kaoxiang.jpg
+a0bcc5a1690216cf00a2eace00e6b387,3,洗衣机,xǐ yī jī,高级,xiyiji.jpg,vocabulary-images/xiyiji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiyiji.jpg
+a0bcc5a1690216cf00a2ead05b94ab9f,5,吸尘器,xī chén qì,高级,xichenqi.jpg,vocabulary-images/xichenqi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xichenqi.jpg
+a0bcc5a1690216cf00a2eab47e2e3316,7,电脑,diàn nǎo,中级,diannao.jpg,vocabulary-images/diannao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/diannao.jpg
+a0bcc5a1690216cf00a2eabf5f4d2172,18,门,mén,中级,men.jpg,vocabulary-images/men.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/men.jpg
+a0bcc5a1690216cf00a2eacb5077f70d,30,车站,chē zhàn,中级,chezhan.jpg,vocabulary-images/chezhan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chezhan.jpg
+a0bcc5a1690216cf00a2eacf5d9f600c,4,烘干机,hōng gān jī,高级,hongganji.jpg,vocabulary-images/hongganji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/hongganji.jpg
+a0bcc5a1690216cf00a2ead16228e45a,6,打印机,dǎ yìn jī,高级,dayinji.jpg,vocabulary-images/dayinji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dayinji.jpg
+a0bcc5a1690216cf00a2ead4176d059a,9,路由器,lù yóu qì,高级,luyouqi.jpg,vocabulary-images/luyouqi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/luyouqi.jpg
+a0bcc5a1690216cf00a2eaa77d25dc8a,14,电视,diàn shì,初级,dianshi.jpg,vocabulary-images/dianshi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dianshi.jpg
+a0bcc5a1690216cf00a2eaa867df81fc,15,太阳,tài yáng,初级,taiyang.jpg,vocabulary-images/taiyang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/taiyang.jpg
+a0bcc5a1690216cf00a2eaba029e3b7d,13,裤子,kù zi,中级,kuzi.jpg,vocabulary-images/kuzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kuzi.jpg
+a0bcc5a1690216cf00a2eabc7b540822,15,沙发,shā fā,中级,shafa.jpg,vocabulary-images/shafa.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shafa.jpg
+a0bcc5a1690216cf00a2ead75ce4a0a6,12,麦克风,mài kè fēng,高级,maikefeng.jpg,vocabulary-images/maikefeng.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/maikefeng.jpg
+a0bcc5a1690216cf00a2eaaa4f9a1a4f,17,星星,xīng xīng,初级,xingxing.jpg,vocabulary-images/xingxing.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xingxing.jpg
+a0bcc5a1690216cf00a2eaab584b21a0,18,汽车,qì chē,初级,qiche.jpg,vocabulary-images/qiche.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/qiche.jpg
+a0bcc5a1690216cf00a2eab502bbedb4,8,手机,shǒu jī,中级,shouji.jpg,vocabulary-images/shouji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shouji.jpg
+a0bcc5a1690216cf00a2eac510fa8fd3,24,公园,gōng yuán,中级,gongyuan.jpg,vocabulary-images/gongyuan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/gongyuan.jpg
+a0bcc5a1690216cf00a2eac73d156169,26,餐厅,cān tīng,中级,canting.jpg,vocabulary-images/canting.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/canting.jpg
+a0bcc5a1690216cf00a2ead377301a18,8,投影仪,tóu yǐng yí,高级,touyingyi.jpg,vocabulary-images/touyingyi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/touyingyi.jpg
+a0bcc5a1690216cf00a2eae35dc24e33,24,盘子,pán zi,高级,panzi.jpg,vocabulary-images/panzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/panzi.jpg
+a0bcc5a1690216cf00a2eadf2ad4d845,20,蜡烛,là zhú,高级,lazhu.jpg,vocabulary-images/lazhu.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/lazhu.jpg
+a0bcc5a1690216cf00a2eaed506b99db,34,牙膏,yá gāo,高级,yagao.jpg,vocabulary-images/yagao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yagao.jpg
+a0bcc5a1690216cf00a2eaee16ca7b57,35,牙刷,yá shuā,高级,yashua.jpg,vocabulary-images/yashua.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yashua.jpg
+a0bcc5a1690216cf00a2eade46c4da9d,19,花瓶,huā píng,高级,huaping.jpg,vocabulary-images/huaping.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/huaping.jpg
+a0bcc5a1690216cf00a2eafa5b425e49,47,锤子,chuí zi,高级,chuizi.jpg,vocabulary-images/chuizi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chuizi.jpg
+a0bcc5a1690216cf00a2eafb71a8e869,48,钉子,dīng zi,高级,dingzi.jpg,vocabulary-images/dingzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/dingzi.jpg
+a0bcc5a1690216cf00a2eaec2817cb05,33,沐浴露,mù yù lù,高级,muyulu.jpg,vocabulary-images/muyulu.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/muyulu.jpg
+a0bcc5a1690216cf00a2eae02614d8ff,21,勺子,sháo zi,高级,shaozi.jpg,vocabulary-images/shaozi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shaozi.jpg
+a0bcc5a1690216cf00a2eada7125cba5,15,摄像头,shè xiàng tóu,高级,shexiangtou.jpg,vocabulary-images/shexiangtou.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shexiangtou.jpg
+a0bcc5a1690216cf00a2eae24351db8d,23,筷子,kuài zi,高级,kuaizi.jpg,vocabulary-images/kuaizi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/kuaizi.jpg
+a0bcc5a1690216cf00a2eafd7108d0b7,50,扳手,bān shǒu,高级,banshou.jpg,vocabulary-images/banshou.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/banshou.jpg
+a0bcc5a1690216cf00a2eaf169183c36,38,梳子,shū zi,高级,shuzi.jpg,vocabulary-images/shuzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/shuzi.jpg
+a0bcc5a1690216cf00a2eadb610e32db,16,遥控器,yáo kòng qì,高级,yaokongqi.jpg,vocabulary-images/yaokongqi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yaokongqi.jpg
+a0bcc5a1690216cf00a2eae54341abc8,26,锅,guō,高级,guo.jpg,vocabulary-images/guo.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/guo.jpg
+a0bcc5a1690216cf00a2eae43a23538f,25,碗,wǎn,高级,wan.jpg,vocabulary-images/wan.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/wan.jpg
+a0bcc5a1690216cf00a2eaf435a591ec,41,拖把,tuō bǎ,高级,tuoba.jpg,vocabulary-images/tuoba.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tuoba.jpg
+a0bcc5a1690216cf00a2eaf8786cb3fd,45,垃圾桶,lā jī tǒng,高级,lajitong.jpg,vocabulary-images/lajitong.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/lajitong.jpg
+a0bcc5a1690216cf00a2eafc6d5e42cc,49,螺丝刀,luó sī dāo,高级,luosidao.jpg,vocabulary-images/luosidao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/luosidao.jpg
+a0bcc5a1690216cf00a2eaf77336748c,44,垃圾袋,lā jī dài,高级,lajidai.jpg,vocabulary-images/lajidai.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/lajidai.jpg
+a0bcc5a1690216cf00a2eae822e228d4,29,案板,àn bǎn,高级,anban.jpg,vocabulary-images/anban.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/anban.jpg
+a0bcc5a1690216cf00a2eae9657a4738,30,调料,tiáo liào,高级,tiaoliao.jpg,vocabulary-images/tiaoliao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tiaoliao.jpg
+a0bcc5a1690216cf00a2eaf675570531,43,簸箕,bò jī,高级,boji.jpg,vocabulary-images/boji.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/boji.jpg
+a0bcc5a1690216cf00a2eae670cc9aad,27,铲子,chǎn zi,高级,chanzi.jpg,vocabulary-images/chanzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chanzi.jpg
+a0bcc5a1690216cf00a2eae738ffbfae,28,菜刀,cài dāo,高级,caidao.jpg,vocabulary-images/caidao.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/caidao.jpg
+a0bcc5a1690216cf00a2eaf075ae6c71,37,浴巾,yù jīn,高级,yujin.jpg,vocabulary-images/yujin.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yujin.jpg
+a0bcc5a1690216cf00a2eadc53475977,17,相册,xiàng cè,高级,xiangce.jpg,vocabulary-images/xiangce.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiangce.jpg
+a0bcc5a1690216cf00a2eadd57369880,18,相框,xiāng kuāng,高级,xiangkuang.jpg,vocabulary-images/xiangkuang.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xiangkuang.jpg
+a0bcc5a1690216cf00a2eaf22acd2e71,39,镜子,jìng zi,高级,jingzi.jpg,vocabulary-images/jingzi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/jingzi.jpg
+a0bcc5a1690216cf00a2eae128f421b7,22,叉子,chā zǐ,高级,chazi.jpg,vocabulary-images/chazi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/chazi.jpg
+a0bcc5a1690216cf00a2eaea2017aa29,31,化妆品,huà zhuāng pǐn,高级,huazhuangpin.jpg,vocabulary-images/huazhuangpin.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/huazhuangpin.jpg
+a0bcc5a1690216cf00a2eaeb2fd580e5,32,洗发水,xǐ fà shuǐ,高级,xifashui.jpg,vocabulary-images/xifashui.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/xifashui.jpg
+a0bcc5a1690216cf00a2eaef5ae955ff,36,毛巾,máo jīn,高级,maojin.jpg,vocabulary-images/maojin.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/maojin.jpg
+a0bcc5a1690216cf00a2eaf31c03899c,40,衣架,yī jià,高级,yijia.jpg,vocabulary-images/yijia.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/yijia.jpg
+a0bcc5a1690216cf00a2eaf563064669,42,扫帚,sào zhǒu,高级,saozhou.jpg,vocabulary-images/saozhou.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/saozhou.jpg
+a0bcc5a1690216cf00a2eaf928f3932f,46,梯子,tī zi,高级,tizi.jpg,vocabulary-images/tizi.jpg,cloud://YOUR_CLOUDBASE_ENV_ID.636c-YOUR_CLOUDBASE_ENV_ID-1384665488/vocabulary-images/tizi.jpg

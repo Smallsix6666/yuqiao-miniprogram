@@ -1,0 +1,77 @@
+<view class="chat-container">
+  <!-- 顶部导航栏 -->
+  <view class="navbar">
+    <view class="navbar-left">
+      <text class="nav-title">AI助手</text>
+    </view>
+    <view class="navbar-right">
+      <button class="nav-btn" bindtap="clearConversation">
+        <text class="nav-btn-text">清空</text>
+      </button>
+    </view>
+  </view>
+
+  <!-- 聊天内容区域（可滚动） -->
+  <scroll-view 
+    class="chat-history" 
+    scroll-y 
+    scroll-top="{{scrollTop}}"
+    scroll-with-animation="true"
+  >
+    <view wx:for="{{conversationList}}" wx:key="index" class="chat-item">
+      <!-- 用户消息（靠右） -->
+      <view class="self-message" wx:if="{{item.isSelf}}">
+        <view class="message-content">
+          <text class="content">{{item.content}}</text>
+          <text class="time">{{item.time}}</text>
+        </view>
+        <view class="avatar">
+          <image wx:if="{{userAvatar}}" src="{{userAvatar}}" class="avatar-img" mode="widthFix"></image>
+          <view wx:else class="avatar-img avatar-empty">我</view>
+        </view>
+      </view>
+      <!-- AI消息（靠左） -->
+      <view class="ai-message" wx:else>
+        <view class="avatar">
+          <image src="{{aiAvatar}}" class="avatar-img" mode="widthFix"></image>
+        </view>
+        <view class="message-content">
+          <text class="content">{{item.content}}</text>
+          <text class="time">{{item.time}}</text>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 输入区域（移除语音按钮） -->
+  <view class="input-area">
+    <input 
+  class="input-box" 
+  placeholder="请输入消息..." 
+  value="{{inputValue}}"
+  bindinput="handleInput"
+  bindconfirm="sendMessage" 
+  auto-height  
+  maxlength="500" 
+  focus="{{autoFocus}}" 
+  placeholder-style="color:#999"
+/>
+    <button class="send-btn" bindtap="sendMessage" disabled="{{!inputValue.trim()}}">
+      发送
+    </button>
+  </view>
+
+  <!-- 加载提示 -->
+  <view wx:if="{{isLoading}}" class="loading">
+    <view class="loading-dots">
+      <view class="dot"></view>
+      <view class="dot"></view>
+      <view class="dot"></view>
+    </view>
+  </view>
+
+  <!-- 提示框 -->
+  <view wx:if="{{showToast}}" class="toast">
+    <text>{{toastText}}</text>
+  </view>
+</view>

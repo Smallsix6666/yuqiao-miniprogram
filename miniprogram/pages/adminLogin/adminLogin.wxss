@@ -1,0 +1,60 @@
+.admin-background {
+    height: 100vh;
+    background: linear-gradient(45deg, #1a73e8, #3f51b5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.admin-container {
+    width: 80%;
+    max-width: 600rpx;
+    background: white;
+    border-radius: 20rpx;
+    padding: 40rpx;
+    box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+
+.admin-logo {
+    font-size: 40rpx;
+    text-align: center;
+    color: #333;
+    margin-bottom: 60rpx;
+    font-weight: bold;
+}
+
+.admin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30rpx;
+}
+
+.admin-input-field {
+    border: 2rpx solid #e0e0e0;
+    border-radius: 10rpx;
+    padding: 20rpx;
+    font-size: 28rpx;
+    background: #f5f5f5;
+}
+
+.admin-login-btn {
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 20rpx;
+    border-radius: 10rpx;
+    font-size: 32rpx;
+    margin-top: 20rpx;
+}
+
+.admin-login-btn:active {
+    background: #1557b0;
+}
+
+.back-to-user {
+    text-align: center;
+    color: #666;
+    font-size: 26rpx;
+    margin-top: 30rpx;
+    text-decoration: underline;
+}

@@ -1,0 +1,56 @@
+<view class="login-page safe-page">
+  <view class="hero">
+    <view class="brand-mark"><image src="/images/logo.png" mode="aspectFit" /></view>
+    <view class="brand-name">语桥计划</view>
+    <view class="brand-subtitle">把每一次开口，都变成向前一步</view>
+  </view>
+
+  <view class="login-card card">
+    <view class="card-title">欢迎回来</view>
+    <view class="card-desc">登录后同步训练进度与测评报告</view>
+
+    <view class="field">
+      <image src="/images/user.png" />
+      <input value="{{username}}" maxlength="20" placeholder="账号" bindinput="onUsernameInput" />
+    </view>
+    <view class="field">
+      <image src="/images/lock.png" />
+      <input value="{{password}}" maxlength="32" password="{{!showPassword}}" placeholder="密码" bindinput="onPasswordInput" confirm-type="done" bindconfirm="login" />
+      <image class="eye" src="{{showPassword ? '/images/eye-open.png' : '/images/eye-close.png'}}" bindtap="togglePasswordVisibility" />
+    </view>
+
+    <view class="helper-row"><text bindtap="forgotPassword">忘记密码</text></view>
+    <button class="primary-button" loading="{{isLoading}}" disabled="{{isLoading}}" bindtap="login">登录</button>
+
+    <view class="divider"><view></view><text>或</text><view></view></view>
+    <button class="wechat-button" disabled="{{isLoading}}" bindtap="wechatLogin">
+      <image src="/images/wechat.png" />微信快捷登录
+    </button>
+  </view>
+
+  <view class="secondary-actions">
+    <text>还没有账号？</text><text class="link" bindtap="toRegister">立即注册</text>
+  </view>
+  <view class="admin-link" bindtap="toAdminLogin">管理员入口</view>
+
+  <view wx:if="{{showProfileSetup}}" class="profile-mask" catchtouchmove="stopPropagation">
+    <view class="profile-dialog" catchtap="stopPropagation">
+      <view class="profile-title">完善微信资料</view>
+      <view class="profile-desc">微信不会自动向小程序提供真实头像和昵称，请由你选择并确认。资料将用于首页、AI 对话和个人中心展示。</view>
+      <button class="avatar-picker" open-type="chooseAvatar" bindchooseavatar="onChooseWechatAvatar">
+        <image wx:if="{{wechatAvatarUrl}}" src="{{wechatAvatarUrl}}" mode="aspectFill" />
+        <view wx:else class="empty-avatar"><view class="empty-avatar-head"></view><view class="empty-avatar-body"></view></view>
+        <view>
+          <text class="avatar-label">选择微信头像</text>
+          <text class="avatar-hint">点击后从微信头像中选择</text>
+        </view>
+      </button>
+      <view class="nickname-field">
+        <text>昵称</text>
+        <input type="nickname" value="{{wechatNickName}}" maxlength="20" placeholder="填写微信昵称" bindinput="onWechatNickNameInput" />
+      </view>
+      <button class="primary-button profile-save" loading="{{profileSaving}}" disabled="{{profileSaving}}" bindtap="saveWechatProfile">保存并进入</button>
+      <button class="profile-skip" disabled="{{profileSaving}}" bindtap="skipWechatProfile">暂不设置</button>
+    </view>
+  </view>
+</view>

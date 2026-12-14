@@ -1,0 +1,18 @@
+<view class="page safe-page">
+  <view class="hero"><text class="eyebrow">阶段性评估</text><text class="title">了解当前训练状态</text><text class="subtitle">选择一项测评，完成后会生成能力概览与练习建议</text></view>
+  <view class="notice"><text class="notice-title">测评前准备</text><text>请在安静环境中进行，保持设备麦克风畅通。结果用于训练参考，不作为医疗诊断。</text></view>
+  <view class="section-title">选择测评</view>
+  <view class="test-list">
+    <view class="test-card pronunciation card" bindtap="goToStageTest">
+      <view class="test-icon">声</view>
+      <view class="test-copy"><text class="test-name">发音能力测评</text><text class="test-desc">朗读词汇与语句，评估清晰度、准确度</text><view class="tags"><text>约 8 分钟</text><text>需要麦克风</text></view></view>
+      <text class="arrow">›</text>
+    </view>
+    <view class="test-card cognition card" bindtap="goToImageTest">
+      <view class="test-icon">图</view>
+      <view class="test-copy"><text class="test-name">图片认知测评</text><text class="test-desc">观察图片并填写词汇，评估理解与词汇掌握</text><view class="tags"><text>约 5 分钟</text><text>无需录音</text></view></view>
+      <text class="arrow">›</text>
+    </view>
+  </view>
+  <view class="tip-card card"><text class="tip-title">温馨提示</text><text>分数有波动很正常。建议在相近的时间和环境下复测，趋势比单次结果更有价值。</text></view>
+</view>

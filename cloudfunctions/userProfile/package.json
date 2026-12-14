@@ -1,0 +1,9 @@
+{
+  "name": "user-profile",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.0.0",
+    "bcryptjs": "^2.4.3"
+  }
+}

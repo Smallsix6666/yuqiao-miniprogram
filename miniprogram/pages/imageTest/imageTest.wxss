@@ -1,0 +1,169 @@
+/* 全局背景：柔和浅灰色（非纯白），提升视觉舒适度 */
+.background {
+  background: linear-gradient(to bottom, #e8f0f8, #f5f7fa);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 30rpx 20rpx;
+  box-sizing: border-box;
+}
+
+/* 内容容器：白色背景+浅阴影，突出主体 */
+.container {
+  padding: 40rpx;
+  background-color: #ffffff;
+  border-radius: 20rpx;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 90%;
+  max-width: 600px;
+  margin-top: 20rpx;
+}
+
+/* 题目进度文字：固定高度，防止跳动 */
+.progress-text {
+  font-size: 32rpx;
+  color: #4a6080;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20rpx;
+  height: 50rpx;
+  line-height: 50rpx;
+}
+
+/* 图片区域：固定宽高，防止跳动 */
+.vocabulary-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 340rpx;
+  margin-bottom: 30rpx;
+}
+
+.image-wrapper {
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e5ec;
+  background: #f0f4f8;
+}
+
+.vocabulary-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 输入区域：固定高度，防止跳动 */
+.input-section {
+  height: 160rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.answer-input {
+  width: 100%;
+  padding: 20rpx;
+  border: 2px solid #d0dce8;
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  box-sizing: border-box;
+  height: 120rpx;
+  line-height: 80rpx;
+  background-color: #ffffff;
+  color: #3a4a5a;
+  text-align: center;
+  /* 垂直居中 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 结果区域：固定最小高度，防止跳动 */
+.result-section {
+  min-height: 140rpx;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  background-color: #f0f4f8;
+  text-align: left;
+  border: 1px solid #dce4ec;
+  box-sizing: border-box;
+}
+
+.accuracy {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #4a7a9a;
+  margin-bottom: 10rpx;
+}
+
+.feedback {
+  font-size: 28rpx;
+  color: #5a7a8a;
+  line-height: 1.6;
+}
+
+/* 提交按钮：统一蓝色 */
+.submit-btn {
+  background: #5a9cd6;
+  color: white;
+  padding: 22rpx 0;
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  border: none;
+  width: 100%;
+  margin: 20rpx 0;
+  box-shadow: 0 3px 10px rgba(90, 156, 214, 0.25);
+}
+
+/* 去除按钮默认样式（小程序特有） */
+.submit-btn::after,
+.prev-next-btn::after {
+  border: none;
+}
+
+/* 上一题/下一题按钮容器 */
+.arrow-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30rpx;
+  gap: 24rpx;
+}
+
+/* 上一题/下一题按钮：统一蓝色 */
+.prev-next-btn {
+  padding: 18rpx 40rpx;
+  background: #5a9cd6;
+  color: white;
+  border-radius: 24rpx;
+  font-size: 30rpx;
+  border: none;
+  box-shadow: 0 3px 10px rgba(90, 156, 214, 0.2);
+}
+
+/* 间距工具类 */
+.mt-4 {
+  margin-top: 16rpx;
+}
+
+.mt-6 {
+  margin-top: 24rpx;
+}
+
+.mt-8 {
+  margin-top: 32rpx;
+}
+
+.mb-6 {
+  margin-bottom: 24rpx;
+}
+
+.text-center {
+  text-align: center;
+}

@@ -1,0 +1,88 @@
+<view class="container">
+  <!-- 顶部导航栏 -->
+  <view class="header">
+    <view class="back-btn" bindtap="navigateBack">
+      <text class="iconfont">‹</text>
+    </view>
+    <view class="header-title">发音视频学习</view>
+    <view class="header-actions">
+      <text class="iconfont">课程</text>
+    </view>
+  </view>
+
+  <!-- 分类标签栏 -->
+  <view class="tabs-container">
+    <scroll-view class="tabs-scroll" scroll-x="true">
+      <view class="tabs">
+        <view 
+          wx:for="{{tabs}}" 
+          wx:key="index"
+          class="tab-item {{activeTab === index ? 'tab-active' : ''}}"
+          data-index="{{index}}"
+          bindtap="switchTab"
+        >
+          {{item}}
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 视频列表区域 -->
+  <scroll-view class="content" scroll-y="true">
+    <view class="section">
+      <view class="section-header">
+        <text class="section-title">{{tabs[activeTab]}}</text> <!-- 修改：显示当前标签标题 -->
+      </view>
+      
+      <view class="video-list">
+        <!-- 修改：数据源从filteredVideos获取 -->
+        <view 
+          wx:for="{{filteredVideos}}" 
+          wx:key="id"
+          class="video-item"
+          data-id="{{item.id}}"
+          bindtap="openVideoModal"
+        >
+          <view class="video-thumb">
+            <image 
+              src="{{item.image}}" 
+              mode="cover" 
+              binderror="onImageError" 
+              data-id="{{item.id}}"
+              lazy-load="false"
+              placeholder-class="image-placeholder"
+            ></image>
+            <view class="video-overlay">
+              <view class="video-info">
+                <text class="video-duration">{{item.duration}}</text>
+                <text class="video-status {{item.completed ? 'completed' : 'uncompleted'}}">
+                  {{item.completed ? '已完成' : '未完成'}}
+                </text>
+              </view>
+              <view class="progress-bar" wx:if="{{item.progress > 0 && !item.completed}}">
+                <view class="progress" style="width: {{item.progress}}%"></view>
+              </view>
+            </view>
+            <view class="play-button">
+              <text class="iconfont">▶</text>
+            </view>
+          </view>
+          
+          <view class="video-detail">
+            <text class="video-title">{{item.title}}</text>
+            <view class="video-meta">
+              <view class="teacher">
+                <text class="iconfont">讲师</text>
+                <text>{{item.teacher}}</text>
+              </view>
+              <view class="views">
+                <text class="iconfont">播放</text>
+                <text>{{item.views}}</text>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+</view>

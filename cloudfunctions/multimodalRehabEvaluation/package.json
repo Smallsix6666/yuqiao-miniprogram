@@ -1,0 +1,10 @@
+{
+  "name": "multimodalRehabEvaluation",
+  "version": "1.0.0",
+  "description": "多模态康复评估模型 - 综合语音、面部表情、手环生理数据",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3",
+    "request-promise": "^4.2.6"
+  }
+}

@@ -1,0 +1,17 @@
+<view class="document safe-page">
+  <view class="title">{{title}}</view>
+  <view class="updated">更新日期：2026年10月3日</view>
+  <block wx:if="{{type === 'privacy'}}">
+    <view class="section"><text class="heading">1. 我们收集的信息</text><text>为提供账号、训练进度和康复评估服务，我们会处理账号标识、训练记录与测评结果。仅在您主动使用相关功能并授权后，才会访问麦克风、相机或蓝牙设备。</text></view>
+    <view class="section"><text class="heading">2. 信息的使用</text><text>录音用于语音识别与发音评分；相机画面用于您主动开启的表情辅助分析；蓝牙数据用于手环状态评估。未经同意，不用于与服务无关的目的。</text></view>
+    <view class="section"><text class="heading">3. 存储与保护</text><text>账号密码采用不可逆哈希保存，第三方服务密钥仅配置在云端。训练数据存储于微信云开发环境，并按最小权限原则访问。</text></view>
+    <view class="section"><text class="heading">4. 您的权利</text><text>您可以在设置中管理系统权限、修改资料、清理本地缓存，或联系项目管理员申请导出、更正和删除云端数据。</text></view>
+    <view class="notice">本小程序用于康复训练辅助，不替代医生诊断、治疗方案或紧急医疗服务。</view>
+  </block>
+  <block wx:else>
+    <view class="section"><text class="heading">1. 服务说明</text><text>语桥计划提供语言康复练习、语音识别评分、学习记录与辅助建议。评估结果受环境噪声、设备状态和网络质量影响，仅供训练参考。</text></view>
+    <view class="section"><text class="heading">2. 用户责任</text><text>请妥善保管账号，不上传违法或侵犯他人权益的内容。未成年人及需要监护的用户应在监护人或专业人员指导下使用。</text></view>
+    <view class="section"><text class="heading">3. 医疗免责声明</text><text>本服务不构成医疗诊断或处方。出现病情变化、吞咽困难、呼吸异常等情况时，请及时咨询专业医疗机构。</text></view>
+    <view class="section"><text class="heading">4. 服务变更</text><text>我们可能根据安全、合规和功能需要更新服务，并在重要变更时提供提示。</text></view>
+  </block>
+</view>
