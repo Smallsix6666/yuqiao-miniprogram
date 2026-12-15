@@ -78,6 +78,9 @@
 .service-icon.video { color: #3568f0; background: #eaf0ff; }
 .service-icon.dialect { color: #7b55c7; background: #f1eafe; }
 .service-icon.wrist { color: #16855f; background: #e5f6ef; }
+.service-icon.agent { color: #2a4c9e; background: #e8efff; }
+.icon-agent::before { content: ''; position: absolute; left: 4rpx; right: 4rpx; top: 6rpx; height: 27rpx; border: 3rpx solid currentColor; border-radius: 9rpx; box-sizing: border-box; }
+.icon-agent::after { content: ''; position: absolute; left: 12rpx; top: 17rpx; width: 5rpx; height: 5rpx; border-radius: 50%; background: currentColor; box-shadow: 10rpx 0 0 currentColor; }
 .icon-glyph { position: relative; width: 38rpx; height: 38rpx; color: currentColor; box-sizing: border-box; }
 .icon-mic::before { content: ''; position: absolute; left: 12rpx; top: 1rpx; width: 14rpx; height: 23rpx; border: 4rpx solid currentColor; border-radius: 12rpx; box-sizing: border-box; }
 .icon-mic::after { content: ''; position: absolute; left: 6rpx; top: 11rpx; width: 26rpx; height: 18rpx; border: 4rpx solid currentColor; border-top: 0; border-radius: 0 0 16rpx 16rpx; box-sizing: border-box; }

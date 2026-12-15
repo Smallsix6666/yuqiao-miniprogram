@@ -65,6 +65,7 @@
 
     <view class="section-heading"><text>辅助学习</text></view>
     <view class="service-list card">
+      <view class="service-row" data-url="/pages/agent/agent" bindtap="openPage"><view class="service-icon agent"><view class="icon-glyph icon-agent"></view></view><view class="service-copy"><text>语桥 Agent</text><text class="sub">查进度、选词汇、排计划，确认后才保存</text></view><text class="arrow">›</text></view>
       <view class="service-row" data-url="/pages/videoLearn/videoLearn" bindtap="openPage"><view class="service-icon video"><view class="icon-glyph icon-play"></view></view><view class="service-copy"><text>发音视频课</text><text class="sub">跟随示范练习口型与舌位</text></view><text class="arrow">›</text></view>
       <view class="service-row" data-url="/pages/dialect/dialect" bindtap="openPage"><view class="service-icon dialect"><view class="icon-glyph icon-wave"><view class="icon-detail"></view></view></view><view class="service-copy"><text>方言情景对话</text><text class="sub">熟悉不同表达，增强适应能力</text></view><text class="arrow">›</text></view>
       <view class="service-row" data-url="/pages/wristbandSetting/wristbandSetting" bindtap="openPage"><view class="service-icon wrist"><view class="icon-glyph icon-wrist"></view></view><view class="service-copy"><text>连接康复手环</text><text class="sub">辅助观察心率与训练状态</text></view><text class="arrow">›</text></view>

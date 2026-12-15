@@ -46,6 +46,11 @@ Page({
     this.setData({ userAvatar: user.avatarUrl || '' });
   },
 
+  // 打开语桥 Agent（工具调用 + 运行时 Harness）
+  goAgent() {
+    wx.navigateTo({ url: '/pages/agent/agent' });
+  },
+
   // 发送欢迎消息
   sendWelcomeMessage() {
     const welcomeContent = "你好，我是语桥 AI 康复助手。你可以和我进行情景对话、口语练习、语句纠错，也可以让我把表达改得更自然。";

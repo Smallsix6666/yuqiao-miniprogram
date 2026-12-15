@@ -6,6 +6,9 @@
       <view><text class="nav-title">AI 康复助手</text><text class="nav-subtitle">口语练习与表达建议</text></view>
     </view>
     <view class="navbar-right">
+      <button class="nav-btn nav-btn-agent" bindtap="goAgent">
+        <text class="nav-btn-text">Agent</text>
+      </button>
       <button class="nav-btn" bindtap="clearConversation">
         <text class="nav-btn-text">清空</text>
       </button>

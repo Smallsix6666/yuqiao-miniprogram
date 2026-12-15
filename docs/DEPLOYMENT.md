@@ -23,6 +23,11 @@
 | `wristband_data` | 手环数据 |
 | `admin` | 管理员账号 |
 | `admin_sessions` | 8 小时有效的管理员会话 |
+| `agent_plans` | 语桥 Agent 经用户确认后保存的练习计划（仅本人可读，经云函数写入） |
+| `agent_pending_actions` | Agent 待确认写操作令牌（5 分钟过期，一次性使用） |
+| `agent_traces` | Agent 每次运行的脱敏 Trace 摘要（工具步骤、耗时、调用次数） |
+
+`agent_plans`、`agent_pending_actions`、`agent_traces` 会在云函数首次写入时尝试自动创建；若当前云环境不允许自动建表，请先在控制台手动创建这三个集合，权限保持“仅创建者可读写”或“所有用户不可读写”（只通过 `agentTool` 云函数访问）。
 
 题库为空时，可以导入 `docs/seed/vocabulary.json` 和 `docs/seed/sentence.json`。正式使用前应由康复专业人员审核题目、难度和措辞。
 
@@ -49,9 +54,16 @@ AI 对话默认使用小程序成长计划提供的 `hy3`：进入当前环境�
 
 在微信开发者工具中逐个“上传并部署：云端安装依赖”：
 
-`login`、`register`、`userProfile`、`checkIn`、`updateUserProgress`、`getStageQuestions`、`speechService`、`aiChat`、`multimodalRehabEvaluation`、`receiveWristbandData`、`adminLogin`、`manageQuestions`。
+`login`、`register`、`userProfile`、`checkIn`、`updateUserProgress`、`getStageQuestions`、`speechService`、`aiChat`、`agentTool`、`multimodalRehabEvaluation`、`receiveWristbandData`、`adminLogin`、`manageQuestions`。
 
 新版将语音识别、发音评分和语音合并到 `speechService`，因此百度语音的 `BAIDU_API_KEY`、`BAIDU_SECRET_KEY` 只需在这一个云函数中配置一次。`checkPronunciation`、`voiceToText`、`speechSynthesis` 仅作为旧版兼容函数保留。
+
+### 4.1 语桥 Agent 云函数 `agentTool`
+
+- 无需新增环境变量或第三方密钥：Agent 的模型调用沿用小程序端 `wx.cloud.extend.AI` 的 `hy3`，失败时回退到已配置 `DEEPSEEK_API_KEY` 的 `aiChat`（`task=agent`）。
+- `agentTool` 是独立的工具网关云函数，不调用外部网络，只访问云数据库；建议在云开发控制台把它的超时时间设为 15～20 秒（默认 3 秒在题库较大时可能偏紧）。
+- 部署后可在控制台测试：`{"action":"call","name":"get_learning_overview","args":{}}`，登录用户应返回 `{ "ok": true, "data": {...} }`；未登录用户应返回 `UNAUTHORIZED`。
+- 新增代码与评测说明见 [AGENT.md](AGENT.md)。
 
 `getToken` 仅保留为旧版本兼容入口，已经弃用。
 

@@ -6,6 +6,7 @@
     "pages/training/training",
     "pages/report/report",
     "pages/ai/ai",
+    "pages/agent/agent",
     "pages/chat/chat",
     "pages/bilibiliPlayer/bilibiliPlayer",
     "pages/videoLearn/videoLearn",

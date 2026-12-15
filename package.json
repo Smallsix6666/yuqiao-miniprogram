@@ -2,6 +2,9 @@
   "name": "yuqiao-miniprogram",
   "private": true,
   "scripts": {
-    "validate": "node tools/validate-project.js"
+    "validate": "node tools/validate-project.js",
+    "test:agent": "node tools/agent-eval/run-agent-eval.js",
+    "test:agent:page": "node tools/agent-eval/run-page-check.js",
+    "test": "node tools/agent-eval/run-agent-eval.js && node tools/agent-eval/run-page-check.js"
   }
 }

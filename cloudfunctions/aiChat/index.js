@@ -33,15 +33,18 @@ exports.main = async (event) => {
   const safeMessages = incoming
     .filter(item => item && ['user', 'assistant', 'system'].includes(item.role))
     .map(item => ({ role: item.role, content: String(item.content || '').slice(0, 2000) }));
-  const systemPrompt = '你是语桥计划的语言康复训练助手。用简洁、温和、易理解的中文回答，优先提供可执行的口语练习建议。不得声称替代医生诊断；涉及急症或明显病情变化时建议尽快就医。';
+  // task=agent 时由 Agent 运行时传入系统提示词（工具协议与安全规则），其余场景保持原有康复助手提示词
+  const isAgentTask = event.task === 'agent';
+  const incomingSystem = isAgentTask && typeof event.system === 'string' ? event.system.trim().slice(0, 12000) : '';
+  const systemPrompt = incomingSystem || '你是语桥计划的语言康复训练助手。用简洁、温和、易理解的中文回答，优先提供可执行的口语练习建议。不得声称替代医生诊断；涉及急症或明显病情变化时建议尽快就医。';
   const messages = [{ role: 'system', content: systemPrompt }].concat(safeMessages.filter(item => item.role !== 'system'));
 
   try {
     const response = await postJson('https://api.deepseek.com/chat/completions', {
       model: process.env.DEEPSEEK_MODEL || 'deepseek-chat',
       messages,
-      temperature: 0.55,
-      max_tokens: 800,
+      temperature: isAgentTask ? 0.2 : 0.55,
+      max_tokens: isAgentTask ? 900 : 800,
       stream: false
     }, { Authorization: `Bearer ${apiKey}` });
     const content = response.data && response.data.choices && response.data.choices[0] && response.data.choices[0].message && response.data.choices[0].message.content;

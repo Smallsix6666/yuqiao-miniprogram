@@ -1,0 +1,136 @@
+<!-- pages/agent/agent.wxml：语桥 Agent 对话页 -->
+<view class="agent-page">
+  <view class="topbar">
+    <view class="topbar-copy">
+      <text class="topbar-title">语桥 Agent</text>
+      <text class="topbar-sub">查进度 · 选内容 · 排计划 · 确认后才保存</text>
+    </view>
+    <view class="topbar-actions">
+      <button class="topbar-btn topbar-btn-plans" bindtap="togglePlans">我的计划 {{plans.length}}</button>
+      <button class="topbar-btn" bindtap="clearConversation">清空</button>
+    </view>
+  </view>
+
+  <scroll-view
+    class="chat-scroll"
+    scroll-y="true"
+    scroll-with-animation="true"
+    scroll-top="{{scrollTop}}"
+    enhanced="true"
+    show-scrollbar="false"
+  >
+    <view class="chat-list">
+      <!-- 我的练习计划：仅展示本人已确认保存的计划 -->
+      <view wx:if="{{showPlans}}" class="plans-panel">
+        <view class="plans-head">
+          <text class="plans-title">我的练习计划（最近 {{plans.length}} 条）</text>
+          <text class="plans-close" bindtap="togglePlans">收起</text>
+        </view>
+        <view wx:if="{{!plans.length}}" class="plans-empty">还没有保存过计划。对 Agent 说“根据我的进度制定今天的练习计划”，确认后就会出现在这里。</view>
+        <view wx:for="{{plans}}" wx:key="id" class="plan-item">
+          <text class="plan-name">{{item.title}}</text>
+          <text wx:if="{{item.focus}}" class="plan-focus">重点：{{item.focus}}</text>
+          <view wx:for="{{item.items}}" wx:for-item="line" wx:for-index="lineIndex" wx:key="lineIndex" class="plan-line">
+            <text>{{lineIndex + 1}}. {{line}}</text>
+          </view>
+          <text wx:if="{{item.reminder}}" class="plan-reminder">提醒：{{item.reminder}}</text>
+          <text wx:if="{{item.createdAt}}" class="plan-date">保存于 {{item.createdAt}}</text>
+        </view>
+      </view>
+
+      <view wx:for="{{messages}}" wx:key="id" class="msg {{item.isUser ? 'msg-user' : 'msg-ai'}}">
+        <view class="msg-avatar {{item.isUser ? 'avatar-user' : 'avatar-ai'}}">{{item.isUser ? '我' : 'A'}}</view>
+        <view class="msg-body">
+          <view class="bubble {{item.isUser ? 'bubble-user' : 'bubble-ai'}}">
+            <text class="bubble-text" user-select="true">{{item.content}}</text>
+          </view>
+
+          <!-- 执行过程（可折叠） -->
+          <view wx:if="{{item.steps && item.steps.length}}" class="trace">
+            <view class="trace-head" data-index="{{index}}" bindtap="toggleSteps">
+              <text class="trace-title">执行过程 · {{item.steps.length}} 步</text>
+              <text class="trace-toggle">{{item.showSteps ? '收起' : '展开'}}</text>
+            </view>
+            <view wx:if="{{item.showSteps}}" class="trace-body">
+              <view wx:for="{{item.steps}}" wx:for-item="step" wx:for-index="stepIndex" wx:key="stepIndex" class="trace-item">
+                <view class="trace-dot trace-{{step.status}}"></view>
+                <view class="trace-copy">
+                  <text class="trace-step-title">{{step.title}}</text>
+                  <text wx:if="{{step.detail}}" class="trace-step-detail">{{step.detail}}</text>
+                </view>
+              </view>
+            </view>
+          </view>
+
+          <!-- 写操作确认卡片：只有用户点击“确认保存”才会写入 -->
+          <view wx:if="{{item.pendingAction}}" class="confirm-card">
+            <text class="confirm-title">需要你确认后才会写入</text>
+            <text class="confirm-summary">{{item.pendingAction.summary}}</text>
+            <view wx:if="{{!item.confirmState}}" class="confirm-actions">
+              <button class="confirm-btn ghost" data-index="{{index}}" bindtap="cancelPending">取消</button>
+              <button class="confirm-btn primary" data-index="{{index}}" bindtap="confirmPending">确认保存</button>
+            </view>
+            <text wx:elif="{{item.confirmState === 'submitting'}}" class="confirm-state">正在提交确认…</text>
+            <text wx:elif="{{item.confirmState === 'confirmed'}}" class="confirm-state done">已确认并保存</text>
+            <text wx:elif="{{item.confirmState === 'cancelled'}}" class="confirm-state">已取消，不会保存</text>
+            <text wx:else class="confirm-state failed">确认未完成，可以重新发起保存</text>
+          </view>
+
+          <view class="msg-meta">
+            <text>{{item.isUser ? '我' : '语桥 Agent'}} · {{item.time}}</text>
+            <text wx:if="{{!item.isUser && item.mode === 'rule'}}" class="meta-tag warn">规则降级</text>
+            <text wx:if="{{!item.isUser && item.status === 'max_steps'}}" class="meta-tag warn">已达步数上限</text>
+            <text wx:if="{{!item.isUser && item.status === 'timeout'}}" class="meta-tag warn">已超时停止</text>
+          </view>
+        </view>
+      </view>
+
+      <!-- 处理中气泡：展示当前阶段与已完成的工具调用 -->
+      <view wx:if="{{isLoading}}" class="msg msg-ai">
+        <view class="msg-avatar avatar-ai">A</view>
+        <view class="msg-body">
+          <view class="bubble bubble-ai">
+            <view class="loading-line">
+              <view class="dot"></view>
+              <view class="dot dot-2"></view>
+              <view class="dot dot-3"></view>
+              <text class="loading-text">{{stageText || '处理中…'}}</text>
+            </view>
+          </view>
+          <view wx:if="{{liveSteps.length}}" class="live-steps">
+            <view wx:for="{{liveSteps}}" wx:key="index" class="live-step">
+              <text>{{item}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="composer">
+    <scroll-view wx:if="{{messages.length <= 1 && !isLoading}}" class="chips" scroll-x="true" show-scrollbar="false">
+      <view class="chip-row">
+        <view wx:for="{{suggestions}}" wx:key="index" class="chip" data-text="{{item}}" bindtap="useSuggestion">{{item}}</view>
+      </view>
+    </scroll-view>
+
+    <view class="composer-row">
+      <input
+        class="composer-input"
+        value="{{inputText}}"
+        placeholder="例如：推荐 3 个中级词汇"
+        bindinput="onInputChange"
+        bindconfirm="sendText"
+        confirm-type="send"
+        maxlength="300"
+        cursor-spacing="12"
+      />
+      <button class="send-btn {{isLoading || !inputText ? 'disabled' : ''}}" bindtap="sendText">{{isLoading ? '处理中' : '发送'}}</button>
+    </view>
+    <text class="composer-tip">Agent 通过云函数读取你的训练数据；保存练习计划前一定会先征求你的确认。</text>
+  </view>
+
+  <view wx:if="{{showToast}}" class="agent-toast">
+    <text>{{toastText}}</text>
+  </view>
+</view>

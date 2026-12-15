@@ -130,5 +130,76 @@ App({
         : (result.message || 'AI 服务暂时不可用'));
     }
     return result.content;
+  },
+
+  /**
+   * 语桥 Agent 的模型调用适配器。
+   * 与普通对话的区别：必须保留 Agent 运行时传入的 system 提示词（工具协议与规则），
+   * 优先使用云开发内置 hy3；失败时降级到 aiChat 兼容云函数（task=agent 时保留自定义 system）。
+   * 返回值统一为 { content, usage, provider }，异常带上 code 与 retryable 供运行时决定是否重试。
+   */
+  async callAgentModel(messages) {
+    const loggedIn = await this.ensureSession();
+    if (!loggedIn) {
+      const authError = new Error('请先登录');
+      authError.code = 'UNAUTHORIZED';
+      authError.retryable = false;
+      throw authError;
+    }
+
+    // 系统提示词单独保留，避免多步工具调用时对话变长后被整体裁剪掉
+    const incoming = (messages || []).filter(Boolean);
+    const systemMessage = incoming
+      .filter(item => item.role === 'system')
+      .map(item => String(item.content || '').slice(0, 6000))
+      .join('\n\n');
+    const dialogue = incoming
+      .filter(item => item.role !== 'system')
+      .slice(-26)
+      .map(item => ({
+        role: item.role === 'assistant' ? 'assistant' : 'user',
+        content: String(item.content || '').slice(0, 6000)
+      }));
+    const fullMessages = systemMessage
+      ? [{ role: 'system', content: systemMessage.slice(0, 12000) }].concat(dialogue)
+      : dialogue;
+
+    let lastMessage = 'AI 服务暂时不可用';
+    const cloudAI = wx.cloud.extend && wx.cloud.extend.AI;
+    if (cloudAI && cloudAI.createModel) {
+      try {
+        const model = cloudAI.createModel('cloudbase');
+        const response = await model.generateText({ model: 'hy3', messages: fullMessages });
+        const content = response && response.choices && response.choices[0]
+          && response.choices[0].message && response.choices[0].message.content;
+        if (content && String(content).trim()) {
+          return { content: String(content), usage: response.usage || null, provider: 'hy3' };
+        }
+        lastMessage = 'AI 模型返回了空内容';
+      } catch (error) {
+        lastMessage = (error && (error.errMsg || error.message)) || lastMessage;
+        console.warn('[Agent][hy3]', lastMessage);
+      }
+    }
+
+    // 兼容方案：aiChat 云函数（task=agent 时使用运行时传入的系统提示词）
+    try {
+      const response = await wx.cloud.callFunction({
+        name: 'aiChat',
+        data: { task: 'agent', system: systemMessage, messages: dialogue }
+      });
+      const result = response.result || {};
+      if (result.success && result.content) {
+        return { content: String(result.content), usage: null, provider: 'aiChat' };
+      }
+      lastMessage = result.message || lastMessage;
+    } catch (error) {
+      lastMessage = (error && (error.errMsg || error.message)) || lastMessage;
+    }
+
+    const modelError = new Error(lastMessage || 'AI 服务暂时不可用');
+    modelError.code = 'MODEL_UNAVAILABLE';
+    modelError.retryable = !/尚未配置|无效|密钥|api key/i.test(lastMessage || '');
+    throw modelError;
   }
 });
